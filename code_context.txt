@@ -1,0 +1,3100 @@
+# Code Context
+# Generated: 2026-05-01T20:18:34+05:30
+# Files: 13
+#
+# To extract all files back to disk, run:
+#   awk '/^BEGIN_FILE:/{f=substr($0,11); sub(/^:/, "", f); next} /^END_FILE:/{f=""; next} f{print > f}' code_context.txt
+#
+# To extract a single file, for example src/main.go, run:
+#   awk '/^BEGIN_FILE:src\/main\.go$/{f=1;next}/^END_FILE:/{f=0}f' code_context.txt > src/main.go
+#
+# path: package-lock.json | lang: json | tokens: 10254 | size: 41016
+BEGIN_FILE:package-lock.json
+{
+  "name": "chatem",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "dependencies": {
+        "puppeteer": "^24.42.0"
+      }
+    },
+    "node_modules/@babel/code-frame": {
+      "version": "7.29.0",
+      "resolved": "https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.0.tgz",
+      "integrity": "sha512-9NhCeYjq9+3uxgdtp20LSiJXJvN0FeCtNGpJxuMFZ1Kv3cWUNb6DOhJwUvcVCzKGR66cw4njwM6hrJLqgOwbcw==",
+      "license": "MIT",
+      "dependencies": {
+        "@babel/helper-validator-identifier": "^7.28.5",
+        "js-tokens": "^4.0.0",
+        "picocolors": "^1.1.1"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/helper-validator-identifier": {
+      "version": "7.28.5",
+      "resolved": "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz",
+      "integrity": "sha512-qSs4ifwzKJSV39ucNjsvc6WVHs6b7S03sOh2OcHF9UHfVPqWWALUsNUVzhSBiItjRZoLHx7nIarVjqKVusUZ1Q==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@puppeteer/browsers": {
+      "version": "2.13.0",
+      "resolved": "https://registry.npmjs.org/@puppeteer/browsers/-/browsers-2.13.0.tgz",
+      "integrity": "sha512-46BZJYJjc/WwmKjsvDFykHtXrtomsCIrwYQPOP7VfMJoZY2bsDF9oROBABR3paDjDcmkUye1Pb1BqdcdiipaWA==",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "debug": "^4.4.3",
+        "extract-zip": "^2.0.1",
+        "progress": "^2.0.3",
+        "proxy-agent": "^6.5.0",
+        "semver": "^7.7.4",
+        "tar-fs": "^3.1.1",
+        "yargs": "^17.7.2"
+      },
+      "bin": {
+        "browsers": "lib/cjs/main-cli.js"
+      },
+      "engines": {
+        "node": ">=18"
+      }
+    },
+    "node_modules/@tootallnate/quickjs-emscripten": {
+      "version": "0.23.0",
+      "resolved": "https://registry.npmjs.org/@tootallnate/quickjs-emscripten/-/quickjs-emscripten-0.23.0.tgz",
+      "integrity": "sha512-C5Mc6rdnsaJDjO3UpGW/CQTHtCKaYlScZTly4JIu97Jxo/odCiH0ITnDXSJPTOrEKk/ycSZ0AOgTmkDtkOsvIA==",
+      "license": "MIT"
+    },
+    "node_modules/@types/node": {
+      "version": "25.6.0",
+      "resolved": "https://registry.npmjs.org/@types/node/-/node-25.6.0.tgz",
+      "integrity": "sha512-+qIYRKdNYJwY3vRCZMdJbPLJAtGjQBudzZzdzwQYkEPQd+PJGixUL5QfvCLDaULoLv+RhT3LDkwEfKaAkgSmNQ==",
+      "license": "MIT",
+      "optional": true,
+      "dependencies": {
+        "undici-types": "~7.19.0"
+      }
+    },
+    "node_modules/@types/yauzl": {
+      "version": "2.10.3",
+      "resolved": "https://registry.npmjs.org/@types/yauzl/-/yauzl-2.10.3.tgz",
+      "integrity": "sha512-oJoftv0LSuaDZE3Le4DbKX+KS9G36NzOeSap90UIK0yMA/NhKJhqlSGtNDORNRaIbQfzjXDrQa0ytJ6mNRGz/Q==",
+      "license": "MIT",
+      "optional": true,
+      "dependencies": {
+        "@types/node": "*"
+      }
+    },
+    "node_modules/agent-base": {
+      "version": "7.1.4",
+      "resolved": "https://registry.npmjs.org/agent-base/-/agent-base-7.1.4.tgz",
+      "integrity": "sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==",
+      "license": "MIT",
+      "engines": {
+        "node": ">= 14"
+      }
+    },
+    "node_modules/ansi-regex": {
+      "version": "5.0.1",
+      "resolved": "https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz",
+      "integrity": "sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=8"
+      }
+    },
+    "node_modules/ansi-styles": {
+      "version": "4.3.0",
+      "resolved": "https://registry.npmjs.org/ansi-styles/-/ansi-styles-4.3.0.tgz",
+      "integrity": "sha512-zbB9rCJAT1rbjiVDb2hqKFHNYLxgtk8NURxZ3IZwD3F6NtxbXZQCnnSi1Lkx+IDohdPlFp222wVALIheZJQSEg==",
+      "license": "MIT",
+      "dependencies": {
+        "color-convert": "^2.0.1"
+      },
+      "engines": {
+        "node": ">=8"
+      },
+      "funding": {
+        "url": "https://github.com/chalk/ansi-styles?sponsor=1"
+      }
+    },
+    "node_modules/argparse": {
+      "version": "2.0.1",
+      "resolved": "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz",
+      "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==",
+      "license": "Python-2.0"
+    },
+    "node_modules/ast-types": {
+      "version": "0.13.4",
+      "resolved": "https://registry.npmjs.org/ast-types/-/ast-types-0.13.4.tgz",
+      "integrity": "sha512-x1FCFnFifvYDDzTaLII71vG5uvDwgtmDTEVWAxrgeiR8VjMONcCXJx7E+USjDtHlwFmt9MysbqgF9b9Vjr6w+w==",
+      "license": "MIT",
+      "dependencies": {
+        "tslib": "^2.0.1"
+      },
+      "engines": {
+        "node": ">=4"
+      }
+    },
+    "node_modules/b4a": {
+      "version": "1.8.0",
+      "resolved": "https://registry.npmjs.org/b4a/-/b4a-1.8.0.tgz",
+      "integrity": "sha512-qRuSmNSkGQaHwNbM7J78Wwy+ghLEYF1zNrSeMxj4Kgw6y33O3mXcQ6Ie9fRvfU/YnxWkOchPXbaLb73TkIsfdg==",
+      "license": "Apache-2.0",
+      "peerDependencies": {
+        "react-native-b4a": "*"
+      },
+      "peerDependenciesMeta": {
+        "react-native-b4a": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/bare-events": {
+      "version": "2.8.2",
+      "resolved": "https://registry.npmjs.org/bare-events/-/bare-events-2.8.2.tgz",
+      "integrity": "sha512-riJjyv1/mHLIPX4RwiK+oW9/4c3TEUeORHKefKAKnZ5kyslbN+HXowtbaVEqt4IMUB7OXlfixcs6gsFeo/jhiQ==",
+      "license": "Apache-2.0",
+      "peerDependencies": {
+        "bare-abort-controller": "*"
+      },
+      "peerDependenciesMeta": {
+        "bare-abort-controller": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/bare-fs": {
+      "version": "4.7.1",
+      "resolved": "https://registry.npmjs.org/bare-fs/-/bare-fs-4.7.1.tgz",
+      "integrity": "sha512-WDRsyVN52eAx/lBamKD6uyw8H4228h/x0sGGGegOamM2cd7Pag88GfMQalobXI+HaEUxpCkbKQUDOQqt9wawRw==",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "bare-events": "^2.5.4",
+        "bare-path": "^3.0.0",
+        "bare-stream": "^2.6.4",
+        "bare-url": "^2.2.2",
+        "fast-fifo": "^1.3.2"
+      },
+      "engines": {
+        "bare": ">=1.16.0"
+      },
+      "peerDependencies": {
+        "bare-buffer": "*"
+      },
+      "peerDependenciesMeta": {
+        "bare-buffer": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/bare-os": {
+      "version": "3.8.7",
+      "resolved": "https://registry.npmjs.org/bare-os/-/bare-os-3.8.7.tgz",
+      "integrity": "sha512-G4Gr1UsGeEy2qtDTZwL7JFLo2wapUarz7iTMcYcMFdS89AIQuBoyjgXZz0Utv7uHs3xA9LckhVbeBi8lEQrC+w==",
+      "license": "Apache-2.0",
+      "engines": {
+        "bare": ">=1.14.0"
+      }
+    },
+    "node_modules/bare-path": {
+      "version": "3.0.0",
+      "resolved": "https://registry.npmjs.org/bare-path/-/bare-path-3.0.0.tgz",
+      "integrity": "sha512-tyfW2cQcB5NN8Saijrhqn0Zh7AnFNsnczRcuWODH0eYAXBsJ5gVxAUuNr7tsHSC6IZ77cA0SitzT+s47kot8Mw==",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "bare-os": "^3.0.1"
+      }
+    },
+    "node_modules/bare-stream": {
+      "version": "2.13.0",
+      "resolved": "https://registry.npmjs.org/bare-stream/-/bare-stream-2.13.0.tgz",
+      "integrity": "sha512-3zAJRZMDFGjdn+RVnNpF9kuELw+0Fl3lpndM4NcEOhb9zwtSo/deETfuIwMSE5BXanA0FrN1qVjffGwAg2Y7EA==",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "streamx": "^2.25.0",
+        "teex": "^1.0.1"
+      },
+      "peerDependencies": {
+        "bare-abort-controller": "*",
+        "bare-buffer": "*",
+        "bare-events": "*"
+      },
+      "peerDependenciesMeta": {
+        "bare-abort-controller": {
+          "optional": true
+        },
+        "bare-buffer": {
+          "optional": true
+        },
+        "bare-events": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/bare-url": {
+      "version": "2.4.1",
+      "resolved": "https://registry.npmjs.org/bare-url/-/bare-url-2.4.1.tgz",
+      "integrity": "sha512-fZapLWNB25gS+etK27NV9KgBNXgo2yeYHuj+OyPblQd6GYAE3JVy6aKxszMV5jhGGFwraXQKA5fldvf3lMyEqw==",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "bare-path": "^3.0.0"
+      }
+    },
+    "node_modules/basic-ftp": {
+      "version": "5.3.0",
+      "resolved": "https://registry.npmjs.org/basic-ftp/-/basic-ftp-5.3.0.tgz",
+      "integrity": "sha512-5K9eNNn7ywHPsYnFwjKgYH8Hf8B5emh7JKcPaVjjrMJFQQwGpwowEnZNEtHs7DfR7hCZsmaK3VA4HUK0YarT+w==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=10.0.0"
+      }
+    },
+    "node_modules/buffer-crc32": {
+      "version": "0.2.13",
+      "resolved": "https://registry.npmjs.org/buffer-crc32/-/buffer-crc32-0.2.13.tgz",
+      "integrity": "sha512-VO9Ht/+p3SN7SKWqcrgEzjGbRSJYTx+Q1pTQC0wrWqHx0vpJraQ6GtHx8tvcg1rlK1byhU5gccxgOgj7B0TDkQ==",
+      "license": "MIT",
+      "engines": {
+        "node": "*"
+      }
+    },
+    "node_modules/callsites": {
+      "version": "3.1.0",
+      "resolved": "https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz",
+      "integrity": "sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=6"
+      }
+    },
+    "node_modules/chromium-bidi": {
+      "version": "14.0.0",
+      "resolved": "https://registry.npmjs.org/chromium-bidi/-/chromium-bidi-14.0.0.tgz",
+      "integrity": "sha512-9gYlLtS6tStdRWzrtXaTMnqcM4dudNegMXJxkR0I/CXObHalYeYcAMPrL19eroNZHtJ8DQmu1E+ZNOYu/IXMXw==",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "mitt": "^3.0.1",
+        "zod": "^3.24.1"
+      },
+      "peerDependencies": {
+        "devtools-protocol": "*"
+      }
+    },
+    "node_modules/cliui": {
+      "version": "8.0.1",
+      "resolved": "https://registry.npmjs.org/cliui/-/cliui-8.0.1.tgz",
+      "integrity": "sha512-BSeNnyus75C4//NQ9gQt1/csTXyo/8Sb+afLAkzAptFuMsod9HFokGNudZpi/oQV73hnVK+sR+5PVRMd+Dr7YQ==",
+      "license": "ISC",
+      "dependencies": {
+        "string-width": "^4.2.0",
+        "strip-ansi": "^6.0.1",
+        "wrap-ansi": "^7.0.0"
+      },
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/color-convert": {
+      "version": "2.0.1",
+      "resolved": "https://registry.npmjs.org/color-convert/-/color-convert-2.0.1.tgz",
+      "integrity": "sha512-RRECPsj7iu/xb5oKYcsFHSppFNnsj/52OVTRKb4zP5onXwVF3zVmmToNcOfGC+CRDpfK/U584fMg38ZHCaElKQ==",
+      "license": "MIT",
+      "dependencies": {
+        "color-name": "~1.1.4"
+      },
+      "engines": {
+        "node": ">=7.0.0"
+      }
+    },
+    "node_modules/color-name": {
+      "version": "1.1.4",
+      "resolved": "https://registry.npmjs.org/color-name/-/color-name-1.1.4.tgz",
+      "integrity": "sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==",
+      "license": "MIT"
+    },
+    "node_modules/cosmiconfig": {
+      "version": "9.0.1",
+      "resolved": "https://registry.npmjs.org/cosmiconfig/-/cosmiconfig-9.0.1.tgz",
+      "integrity": "sha512-hr4ihw+DBqcvrsEDioRO31Z17x71pUYoNe/4h6Z0wB72p7MU7/9gH8Q3s12NFhHPfYBBOV3qyfUxmr/Yn3shnQ==",
+      "license": "MIT",
+      "dependencies": {
+        "env-paths": "^2.2.1",
+        "import-fresh": "^3.3.0",
+        "js-yaml": "^4.1.0",
+        "parse-json": "^5.2.0"
+      },
+      "engines": {
+        "node": ">=14"
+      },
+      "funding": {
+        "url": "https://github.com/sponsors/d-fischer"
+      },
+      "peerDependencies": {
+        "typescript": ">=4.9.5"
+      },
+      "peerDependenciesMeta": {
+        "typescript": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/data-uri-to-buffer": {
+      "version": "6.0.2",
+      "resolved": "https://registry.npmjs.org/data-uri-to-buffer/-/data-uri-to-buffer-6.0.2.tgz",
+      "integrity": "sha512-7hvf7/GW8e86rW0ptuwS3OcBGDjIi6SZva7hCyWC0yYry2cOPmLIjXAUHI6DK2HsnwJd9ifmt57i8eV2n4YNpw==",
+      "license": "MIT",
+      "engines": {
+        "node": ">= 14"
+      }
+    },
+    "node_modules/debug": {
+      "version": "4.4.3",
+      "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+      "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+      "license": "MIT",
+      "dependencies": {
+        "ms": "^2.1.3"
+      },
+      "engines": {
+        "node": ">=6.0"
+      },
+      "peerDependenciesMeta": {
+        "supports-color": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/degenerator": {
+      "version": "5.0.1",
+      "resolved": "https://registry.npmjs.org/degenerator/-/degenerator-5.0.1.tgz",
+      "integrity": "sha512-TllpMR/t0M5sqCXfj85i4XaAzxmS5tVA16dqvdkMwGmzI+dXLXnw3J+3Vdv7VKw+ThlTMboK6i9rnZ6Nntj5CQ==",
+      "license": "MIT",
+      "dependencies": {
+        "ast-types": "^0.13.4",
+        "escodegen": "^2.1.0",
+        "esprima": "^4.0.1"
+      },
+      "engines": {
+        "node": ">= 14"
+      }
+    },
+    "node_modules/devtools-protocol": {
+      "version": "0.0.1595872",
+      "resolved": "https://registry.npmjs.org/devtools-protocol/-/devtools-protocol-0.0.1595872.tgz",
+      "integrity": "sha512-kRfgp8vWVjBu/fbYCiVFiOqsCk3CrMKEo3WbgGT2NXK2dG7vawWPBljixajVgGK9II8rDO9G0oD0zLt3I1daRg==",
+      "license": "BSD-3-Clause"
+    },
+    "node_modules/emoji-regex": {
+      "version": "8.0.0",
+      "resolved": "https://registry.npmjs.org/emoji-regex/-/emoji-regex-8.0.0.tgz",
+      "integrity": "sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==",
+      "license": "MIT"
+    },
+    "node_modules/end-of-stream": {
+      "version": "1.4.5",
+      "resolved": "https://registry.npmjs.org/end-of-stream/-/end-of-stream-1.4.5.tgz",
+      "integrity": "sha512-ooEGc6HP26xXq/N+GCGOT0JKCLDGrq2bQUZrQ7gyrJiZANJ/8YDTxTpQBXGMn+WbIQXNVpyWymm7KYVICQnyOg==",
+      "license": "MIT",
+      "dependencies": {
+        "once": "^1.4.0"
+      }
+    },
+    "node_modules/env-paths": {
+      "version": "2.2.1",
+      "resolved": "https://registry.npmjs.org/env-paths/-/env-paths-2.2.1.tgz",
+      "integrity": "sha512-+h1lkLKhZMTYjog1VEpJNG7NZJWcuc2DDk/qsqSTRRCOXiLjeQ1d1/udrUGhqMxUgAlwKNZ0cf2uqan5GLuS2A==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=6"
+      }
+    },
+    "node_modules/error-ex": {
+      "version": "1.3.4",
+      "resolved": "https://registry.npmjs.org/error-ex/-/error-ex-1.3.4.tgz",
+      "integrity": "sha512-sqQamAnR14VgCr1A618A3sGrygcpK+HEbenA/HiEAkkUwcZIIB/tgWqHFxWgOyDh4nB4JCRimh79dR5Ywc9MDQ==",
+      "license": "MIT",
+      "dependencies": {
+        "is-arrayish": "^0.2.1"
+      }
+    },
+    "node_modules/escalade": {
+      "version": "3.2.0",
+      "resolved": "https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz",
+      "integrity": "sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=6"
+      }
+    },
+    "node_modules/escodegen": {
+      "version": "2.1.0",
+      "resolved": "https://registry.npmjs.org/escodegen/-/escodegen-2.1.0.tgz",
+      "integrity": "sha512-2NlIDTwUWJN0mRPQOdtQBzbUHvdGY2P1VXSyU83Q3xKxM7WHX2Ql8dKq782Q9TgQUNOLEzEYu9bzLNj1q88I5w==",
+      "license": "BSD-2-Clause",
+      "dependencies": {
+        "esprima": "^4.0.1",
+        "estraverse": "^5.2.0",
+        "esutils": "^2.0.2"
+      },
+      "bin": {
+        "escodegen": "bin/escodegen.js",
+        "esgenerate": "bin/esgenerate.js"
+      },
+      "engines": {
+        "node": ">=6.0"
+      },
+      "optionalDependencies": {
+        "source-map": "~0.6.1"
+      }
+    },
+    "node_modules/esprima": {
+      "version": "4.0.1",
+      "resolved": "https://registry.npmjs.org/esprima/-/esprima-4.0.1.tgz",
+      "integrity": "sha512-eGuFFw7Upda+g4p+QHvnW0RyTX/SVeJBDM/gCtMARO0cLuT2HcEKnTPvhjV6aGeqrCB/sbNop0Kszm0jsaWU4A==",
+      "license": "BSD-2-Clause",
+      "bin": {
+        "esparse": "bin/esparse.js",
+        "esvalidate": "bin/esvalidate.js"
+      },
+      "engines": {
+        "node": ">=4"
+      }
+    },
+    "node_modules/estraverse": {
+      "version": "5.3.0",
+      "resolved": "https://registry.npmjs.org/estraverse/-/estraverse-5.3.0.tgz",
+      "integrity": "sha512-MMdARuVEQziNTeJD8DgMqmhwR11BRQ/cBP+pLtYdSTnf3MIO8fFeiINEbX36ZdNlfU/7A9f3gUw49B3oQsvwBA==",
+      "license": "BSD-2-Clause",
+      "engines": {
+        "node": ">=4.0"
+      }
+    },
+    "node_modules/esutils": {
+      "version": "2.0.3",
+      "resolved": "https://registry.npmjs.org/esutils/-/esutils-2.0.3.tgz",
+      "integrity": "sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g==",
+      "license": "BSD-2-Clause",
+      "engines": {
+        "node": ">=0.10.0"
+      }
+    },
+    "node_modules/events-universal": {
+      "version": "1.0.1",
+      "resolved": "https://registry.npmjs.org/events-universal/-/events-universal-1.0.1.tgz",
+      "integrity": "sha512-LUd5euvbMLpwOF8m6ivPCbhQeSiYVNb8Vs0fQ8QjXo0JTkEHpz8pxdQf0gStltaPpw0Cca8b39KxvK9cfKRiAw==",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "bare-events": "^2.7.0"
+      }
+    },
+    "node_modules/extract-zip": {
+      "version": "2.0.1",
+      "resolved": "https://registry.npmjs.org/extract-zip/-/extract-zip-2.0.1.tgz",
+      "integrity": "sha512-GDhU9ntwuKyGXdZBUgTIe+vXnWj0fppUEtMDL0+idd5Sta8TGpHssn/eusA9mrPr9qNDym6SxAYZjNvCn/9RBg==",
+      "license": "BSD-2-Clause",
+      "dependencies": {
+        "debug": "^4.1.1",
+        "get-stream": "^5.1.0",
+        "yauzl": "^2.10.0"
+      },
+      "bin": {
+        "extract-zip": "cli.js"
+      },
+      "engines": {
+        "node": ">= 10.17.0"
+      },
+      "optionalDependencies": {
+        "@types/yauzl": "^2.9.1"
+      }
+    },
+    "node_modules/fast-fifo": {
+      "version": "1.3.2",
+      "resolved": "https://registry.npmjs.org/fast-fifo/-/fast-fifo-1.3.2.tgz",
+      "integrity": "sha512-/d9sfos4yxzpwkDkuN7k2SqFKtYNmCTzgfEpz82x34IM9/zc8KGxQoXg1liNC/izpRM/MBdt44Nmx41ZWqk+FQ==",
+      "license": "MIT"
+    },
+    "node_modules/fd-slicer": {
+      "version": "1.1.0",
+      "resolved": "https://registry.npmjs.org/fd-slicer/-/fd-slicer-1.1.0.tgz",
+      "integrity": "sha512-cE1qsB/VwyQozZ+q1dGxR8LBYNZeofhEdUNGSMbQD3Gw2lAzX9Zb3uIU6Ebc/Fmyjo9AWWfnn0AUCHqtevs/8g==",
+      "license": "MIT",
+      "dependencies": {
+        "pend": "~1.2.0"
+      }
+    },
+    "node_modules/get-caller-file": {
+      "version": "2.0.5",
+      "resolved": "https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz",
+      "integrity": "sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg==",
+      "license": "ISC",
+      "engines": {
+        "node": "6.* || 8.* || >= 10.*"
+      }
+    },
+    "node_modules/get-stream": {
+      "version": "5.2.0",
+      "resolved": "https://registry.npmjs.org/get-stream/-/get-stream-5.2.0.tgz",
+      "integrity": "sha512-nBF+F1rAZVCu/p7rjzgA+Yb4lfYXrpl7a6VmJrU8wF9I1CKvP/QwPNZHnOlwbTkY6dvtFIzFMSyQXbLoTQPRpA==",
+      "license": "MIT",
+      "dependencies": {
+        "pump": "^3.0.0"
+      },
+      "engines": {
+        "node": ">=8"
+      },
+      "funding": {
+        "url": "https://github.com/sponsors/sindresorhus"
+      }
+    },
+    "node_modules/get-uri": {
+      "version": "6.0.5",
+      "resolved": "https://registry.npmjs.org/get-uri/-/get-uri-6.0.5.tgz",
+      "integrity": "sha512-b1O07XYq8eRuVzBNgJLstU6FYc1tS6wnMtF1I1D9lE8LxZSOGZ7LhxN54yPP6mGw5f2CkXY2BQUL9Fx41qvcIg==",
+      "license": "MIT",
+      "dependencies": {
+        "basic-ftp": "^5.0.2",
+        "data-uri-to-buffer": "^6.0.2",
+        "debug": "^4.3.4"
+      },
+      "engines": {
+        "node": ">= 14"
+      }
+    },
+    "node_modules/http-proxy-agent": {
+      "version": "7.0.2",
+      "resolved": "https://registry.npmjs.org/http-proxy-agent/-/http-proxy-agent-7.0.2.tgz",
+      "integrity": "sha512-T1gkAiYYDWYx3V5Bmyu7HcfcvL7mUrTWiM6yOfa3PIphViJ/gFPbvidQ+veqSOHci/PxBcDabeUNCzpOODJZig==",
+      "license": "MIT",
+      "dependencies": {
+        "agent-base": "^7.1.0",
+        "debug": "^4.3.4"
+      },
+      "engines": {
+        "node": ">= 14"
+      }
+    },
+    "node_modules/https-proxy-agent": {
+      "version": "7.0.6",
+      "resolved": "https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-7.0.6.tgz",
+      "integrity": "sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==",
+      "license": "MIT",
+      "dependencies": {
+        "agent-base": "^7.1.2",
+        "debug": "4"
+      },
+      "engines": {
+        "node": ">= 14"
+      }
+    },
+    "node_modules/import-fresh": {
+      "version": "3.3.1",
+      "resolved": "https://registry.npmjs.org/import-fresh/-/import-fresh-3.3.1.tgz",
+      "integrity": "sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ==",
+      "license": "MIT",
+      "dependencies": {
+        "parent-module": "^1.0.0",
+        "resolve-from": "^4.0.0"
+      },
+      "engines": {
+        "node": ">=6"
+      },
+      "funding": {
+        "url": "https://github.com/sponsors/sindresorhus"
+      }
+    },
+    "node_modules/ip-address": {
+      "version": "10.1.0",
+      "resolved": "https://registry.npmjs.org/ip-address/-/ip-address-10.1.0.tgz",
+      "integrity": "sha512-XXADHxXmvT9+CRxhXg56LJovE+bmWnEWB78LB83VZTprKTmaC5QfruXocxzTZ2Kl0DNwKuBdlIhjL8LeY8Sf8Q==",
+      "license": "MIT",
+      "engines": {
+        "node": ">= 12"
+      }
+    },
+    "node_modules/is-arrayish": {
+      "version": "0.2.1",
+      "resolved": "https://registry.npmjs.org/is-arrayish/-/is-arrayish-0.2.1.tgz",
+      "integrity": "sha512-zz06S8t0ozoDXMG+ube26zeCTNXcKIPJZJi8hBrF4idCLms4CG9QtK7qBl1boi5ODzFpjswb5JPmHCbMpjaYzg==",
+      "license": "MIT"
+    },
+    "node_modules/is-fullwidth-code-point": {
+      "version": "3.0.0",
+      "resolved": "https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz",
+      "integrity": "sha512-zymm5+u+sCsSWyD9qNaejV3DFvhCKclKdizYaJUuHA83RLjb7nSuGnddCHGv0hk+KY7BMAlsWeK4Ueg6EV6XQg==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=8"
+      }
+    },
+    "node_modules/js-tokens": {
+      "version": "4.0.0",
+      "resolved": "https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz",
+      "integrity": "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==",
+      "license": "MIT"
+    },
+    "node_modules/js-yaml": {
+      "version": "4.1.1",
+      "resolved": "https://registry.npmjs.org/js-yaml/-/js-yaml-4.1.1.tgz",
+      "integrity": "sha512-qQKT4zQxXl8lLwBtHMWwaTcGfFOZviOJet3Oy/xmGk2gZH677CJM9EvtfdSkgWcATZhj/55JZ0rmy3myCT5lsA==",
+      "license": "MIT",
+      "dependencies": {
+        "argparse": "^2.0.1"
+      },
+      "bin": {
+        "js-yaml": "bin/js-yaml.js"
+      }
+    },
+    "node_modules/json-parse-even-better-errors": {
+      "version": "2.3.1",
+      "resolved": "https://registry.npmjs.org/json-parse-even-better-errors/-/json-parse-even-better-errors-2.3.1.tgz",
+      "integrity": "sha512-xyFwyhro/JEof6Ghe2iz2NcXoj2sloNsWr/XsERDK/oiPCfaNhl5ONfp+jQdAZRQQ0IJWNzH9zIZF7li91kh2w==",
+      "license": "MIT"
+    },
+    "node_modules/lines-and-columns": {
+      "version": "1.2.4",
+      "resolved": "https://registry.npmjs.org/lines-and-columns/-/lines-and-columns-1.2.4.tgz",
+      "integrity": "sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==",
+      "license": "MIT"
+    },
+    "node_modules/lru-cache": {
+      "version": "7.18.3",
+      "resolved": "https://registry.npmjs.org/lru-cache/-/lru-cache-7.18.3.tgz",
+      "integrity": "sha512-jumlc0BIUrS3qJGgIkWZsyfAM7NCWiBcCDhnd+3NNM5KbBmLTgHVfWBcg6W+rLUsIpzpERPsvwUP7CckAQSOoA==",
+      "license": "ISC",
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/mitt": {
+      "version": "3.0.1",
+      "resolved": "https://registry.npmjs.org/mitt/-/mitt-3.0.1.tgz",
+      "integrity": "sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw==",
+      "license": "MIT"
+    },
+    "node_modules/ms": {
+      "version": "2.1.3",
+      "resolved": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+      "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+      "license": "MIT"
+    },
+    "node_modules/netmask": {
+      "version": "2.1.1",
+      "resolved": "https://registry.npmjs.org/netmask/-/netmask-2.1.1.tgz",
+      "integrity": "sha512-eonl3sLUha+S1GzTPxychyhnUzKyeQkZ7jLjKrBagJgPla13F+uQ71HgpFefyHgqrjEbCPkDArxYsjY8/+gLKA==",
+      "license": "MIT",
+      "engines": {
+        "node": ">= 0.4.0"
+      }
+    },
+    "node_modules/once": {
+      "version": "1.4.0",
+      "resolved": "https://registry.npmjs.org/once/-/once-1.4.0.tgz",
+      "integrity": "sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==",
+      "license": "ISC",
+      "dependencies": {
+        "wrappy": "1"
+      }
+    },
+    "node_modules/pac-proxy-agent": {
+      "version": "7.2.0",
+      "resolved": "https://registry.npmjs.org/pac-proxy-agent/-/pac-proxy-agent-7.2.0.tgz",
+      "integrity": "sha512-TEB8ESquiLMc0lV8vcd5Ql/JAKAoyzHFXaStwjkzpOpC5Yv+pIzLfHvjTSdf3vpa2bMiUQrg9i6276yn8666aA==",
+      "license": "MIT",
+      "dependencies": {
+        "@tootallnate/quickjs-emscripten": "^0.23.0",
+        "agent-base": "^7.1.2",
+        "debug": "^4.3.4",
+        "get-uri": "^6.0.1",
+        "http-proxy-agent": "^7.0.0",
+        "https-proxy-agent": "^7.0.6",
+        "pac-resolver": "^7.0.1",
+        "socks-proxy-agent": "^8.0.5"
+      },
+      "engines": {
+        "node": ">= 14"
+      }
+    },
+    "node_modules/pac-resolver": {
+      "version": "7.0.1",
+      "resolved": "https://registry.npmjs.org/pac-resolver/-/pac-resolver-7.0.1.tgz",
+      "integrity": "sha512-5NPgf87AT2STgwa2ntRMr45jTKrYBGkVU36yT0ig/n/GMAa3oPqhZfIQ2kMEimReg0+t9kZViDVZ83qfVUlckg==",
+      "license": "MIT",
+      "dependencies": {
+        "degenerator": "^5.0.0",
+        "netmask": "^2.0.2"
+      },
+      "engines": {
+        "node": ">= 14"
+      }
+    },
+    "node_modules/parent-module": {
+      "version": "1.0.1",
+      "resolved": "https://registry.npmjs.org/parent-module/-/parent-module-1.0.1.tgz",
+      "integrity": "sha512-GQ2EWRpQV8/o+Aw8YqtfZZPfNRWZYkbidE9k5rpl/hC3vtHHBfGm2Ifi6qWV+coDGkrUKZAxE3Lot5kcsRlh+g==",
+      "license": "MIT",
+      "dependencies": {
+        "callsites": "^3.0.0"
+      },
+      "engines": {
+        "node": ">=6"
+      }
+    },
+    "node_modules/parse-json": {
+      "version": "5.2.0",
+      "resolved": "https://registry.npmjs.org/parse-json/-/parse-json-5.2.0.tgz",
+      "integrity": "sha512-ayCKvm/phCGxOkYRSCM82iDwct8/EonSEgCSxWxD7ve6jHggsFl4fZVQBPRNgQoKiuV/odhFrGzQXZwbifC8Rg==",
+      "license": "MIT",
+      "dependencies": {
+        "@babel/code-frame": "^7.0.0",
+        "error-ex": "^1.3.1",
+        "json-parse-even-better-errors": "^2.3.0",
+        "lines-and-columns": "^1.1.6"
+      },
+      "engines": {
+        "node": ">=8"
+      },
+      "funding": {
+        "url": "https://github.com/sponsors/sindresorhus"
+      }
+    },
+    "node_modules/pend": {
+      "version": "1.2.0",
+      "resolved": "https://registry.npmjs.org/pend/-/pend-1.2.0.tgz",
+      "integrity": "sha512-F3asv42UuXchdzt+xXqfW1OGlVBe+mxa2mqI0pg5yAHZPvFmY3Y6drSf/GQ1A86WgWEN9Kzh/WrgKa6iGcHXLg==",
+      "license": "MIT"
+    },
+    "node_modules/picocolors": {
+      "version": "1.1.1",
+      "resolved": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+      "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==",
+      "license": "ISC"
+    },
+    "node_modules/progress": {
+      "version": "2.0.3",
+      "resolved": "https://registry.npmjs.org/progress/-/progress-2.0.3.tgz",
+      "integrity": "sha512-7PiHtLll5LdnKIMw100I+8xJXR5gW2QwWYkT6iJva0bXitZKa/XMrSbdmg3r2Xnaidz9Qumd0VPaMrZlF9V9sA==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=0.4.0"
+      }
+    },
+    "node_modules/proxy-agent": {
+      "version": "6.5.0",
+      "resolved": "https://registry.npmjs.org/proxy-agent/-/proxy-agent-6.5.0.tgz",
+      "integrity": "sha512-TmatMXdr2KlRiA2CyDu8GqR8EjahTG3aY3nXjdzFyoZbmB8hrBsTyMezhULIXKnC0jpfjlmiZ3+EaCzoInSu/A==",
+      "license": "MIT",
+      "dependencies": {
+        "agent-base": "^7.1.2",
+        "debug": "^4.3.4",
+        "http-proxy-agent": "^7.0.1",
+        "https-proxy-agent": "^7.0.6",
+        "lru-cache": "^7.14.1",
+        "pac-proxy-agent": "^7.1.0",
+        "proxy-from-env": "^1.1.0",
+        "socks-proxy-agent": "^8.0.5"
+      },
+      "engines": {
+        "node": ">= 14"
+      }
+    },
+    "node_modules/proxy-from-env": {
+      "version": "1.1.0",
+      "resolved": "https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz",
+      "integrity": "sha512-D+zkORCbA9f1tdWRK0RaCR3GPv50cMxcrz4X8k5LTSUD1Dkw47mKJEZQNunItRTkWwgtaUSo1RVFRIG9ZXiFYg==",
+      "license": "MIT"
+    },
+    "node_modules/pump": {
+      "version": "3.0.4",
+      "resolved": "https://registry.npmjs.org/pump/-/pump-3.0.4.tgz",
+      "integrity": "sha512-VS7sjc6KR7e1ukRFhQSY5LM2uBWAUPiOPa/A3mkKmiMwSmRFUITt0xuj+/lesgnCv+dPIEYlkzrcyXgquIHMcA==",
+      "license": "MIT",
+      "dependencies": {
+        "end-of-stream": "^1.1.0",
+        "once": "^1.3.1"
+      }
+    },
+    "node_modules/puppeteer": {
+      "version": "24.42.0",
+      "resolved": "https://registry.npmjs.org/puppeteer/-/puppeteer-24.42.0.tgz",
+      "integrity": "sha512-94MoPfFp2eY3eYIMdINkez4IOP5TMHntlZbVx06fHlQTtiQiYgaY0L2Zzfod8PVUkPqP7m3Qlre2v8YS8cudPA==",
+      "hasInstallScript": true,
+      "license": "Apache-2.0",
+      "dependencies": {
+        "@puppeteer/browsers": "2.13.0",
+        "chromium-bidi": "14.0.0",
+        "cosmiconfig": "^9.0.0",
+        "devtools-protocol": "0.0.1595872",
+        "puppeteer-core": "24.42.0",
+        "typed-query-selector": "^2.12.1"
+      },
+      "bin": {
+        "puppeteer": "lib/cjs/puppeteer/node/cli.js"
+      },
+      "engines": {
+        "node": ">=18"
+      }
+    },
+    "node_modules/puppeteer-core": {
+      "version": "24.42.0",
+      "resolved": "https://registry.npmjs.org/puppeteer-core/-/puppeteer-core-24.42.0.tgz",
+      "integrity": "sha512-T4zXokk/izH01fYPhyyev1A4piWiOKrYq7CUFpdoYQxmOnXoV6YjUabmfIjCYkNspSoAXIxRid3Tw+Vg0fthYg==",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "@puppeteer/browsers": "2.13.0",
+        "chromium-bidi": "14.0.0",
+        "debug": "^4.4.3",
+        "devtools-protocol": "0.0.1595872",
+        "typed-query-selector": "^2.12.1",
+        "webdriver-bidi-protocol": "0.4.1",
+        "ws": "^8.19.0"
+      },
+      "engines": {
+        "node": ">=18"
+      }
+    },
+    "node_modules/require-directory": {
+      "version": "2.1.1",
+      "resolved": "https://registry.npmjs.org/require-directory/-/require-directory-2.1.1.tgz",
+      "integrity": "sha512-fGxEI7+wsG9xrvdjsrlmL22OMTTiHRwAMroiEeMgq8gzoLC/PQr7RsRDSTLUg/bZAZtF+TVIkHc6/4RIKrui+Q==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=0.10.0"
+      }
+    },
+    "node_modules/resolve-from": {
+      "version": "4.0.0",
+      "resolved": "https://registry.npmjs.org/resolve-from/-/resolve-from-4.0.0.tgz",
+      "integrity": "sha512-pb/MYmXstAkysRFx8piNI1tGFNQIFA3vkE3Gq4EuA1dF6gHp/+vgZqsCGJapvy8N3Q+4o7FwvquPJcnZ7RYy4g==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=4"
+      }
+    },
+    "node_modules/semver": {
+      "version": "7.7.4",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-7.7.4.tgz",
+      "integrity": "sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==",
+      "license": "ISC",
+      "bin": {
+        "semver": "bin/semver.js"
+      },
+      "engines": {
+        "node": ">=10"
+      }
+    },
+    "node_modules/smart-buffer": {
+      "version": "4.2.0",
+      "resolved": "https://registry.npmjs.org/smart-buffer/-/smart-buffer-4.2.0.tgz",
+      "integrity": "sha512-94hK0Hh8rPqQl2xXc3HsaBoOXKV20MToPkcXvwbISWLEs+64sBq5kFgn2kJDHb1Pry9yrP0dxrCI9RRci7RXKg==",
+      "license": "MIT",
+      "engines": {
+        "node": ">= 6.0.0",
+        "npm": ">= 3.0.0"
+      }
+    },
+    "node_modules/socks": {
+      "version": "2.8.7",
+      "resolved": "https://registry.npmjs.org/socks/-/socks-2.8.7.tgz",
+      "integrity": "sha512-HLpt+uLy/pxB+bum/9DzAgiKS8CX1EvbWxI4zlmgGCExImLdiad2iCwXT5Z4c9c3Eq8rP2318mPW2c+QbtjK8A==",
+      "license": "MIT",
+      "dependencies": {
+        "ip-address": "^10.0.1",
+        "smart-buffer": "^4.2.0"
+      },
+      "engines": {
+        "node": ">= 10.0.0",
+        "npm": ">= 3.0.0"
+      }
+    },
+    "node_modules/socks-proxy-agent": {
+      "version": "8.0.5",
+      "resolved": "https://registry.npmjs.org/socks-proxy-agent/-/socks-proxy-agent-8.0.5.tgz",
+      "integrity": "sha512-HehCEsotFqbPW9sJ8WVYB6UbmIMv7kUUORIF2Nncq4VQvBfNBLibW9YZR5dlYCSUhwcD628pRllm7n+E+YTzJw==",
+      "license": "MIT",
+      "dependencies": {
+        "agent-base": "^7.1.2",
+        "debug": "^4.3.4",
+        "socks": "^2.8.3"
+      },
+      "engines": {
+        "node": ">= 14"
+      }
+    },
+    "node_modules/source-map": {
+      "version": "0.6.1",
+      "resolved": "https://registry.npmjs.org/source-map/-/source-map-0.6.1.tgz",
+      "integrity": "sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g==",
+      "license": "BSD-3-Clause",
+      "optional": true,
+      "engines": {
+        "node": ">=0.10.0"
+      }
+    },
+    "node_modules/streamx": {
+      "version": "2.25.0",
+      "resolved": "https://registry.npmjs.org/streamx/-/streamx-2.25.0.tgz",
+      "integrity": "sha512-0nQuG6jf1w+wddNEEXCF4nTg3LtufWINB5eFEN+5TNZW7KWJp6x87+JFL43vaAUPyCfH1wID+mNVyW6OHtFamg==",
+      "license": "MIT",
+      "dependencies": {
+        "events-universal": "^1.0.0",
+        "fast-fifo": "^1.3.2",
+        "text-decoder": "^1.1.0"
+      }
+    },
+    "node_modules/string-width": {
+      "version": "4.2.3",
+      "resolved": "https://registry.npmjs.org/string-width/-/string-width-4.2.3.tgz",
+      "integrity": "sha512-wKyQRQpjJ0sIp62ErSZdGsjMJWsap5oRNihHhu6G7JVO/9jIB6UyevL+tXuOqrng8j/cxKTWyWUwvSTriiZz/g==",
+      "license": "MIT",
+      "dependencies": {
+        "emoji-regex": "^8.0.0",
+        "is-fullwidth-code-point": "^3.0.0",
+        "strip-ansi": "^6.0.1"
+      },
+      "engines": {
+        "node": ">=8"
+      }
+    },
+    "node_modules/strip-ansi": {
+      "version": "6.0.1",
+      "resolved": "https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz",
+      "integrity": "sha512-Y38VPSHcqkFrCpFnQ9vuSXmquuv5oXOKpGeT6aGrr3o3Gc9AlVa6JBfUSOCnbxGGZF+/0ooI7KrPuUSztUdU5A==",
+      "license": "MIT",
+      "dependencies": {
+        "ansi-regex": "^5.0.1"
+      },
+      "engines": {
+        "node": ">=8"
+      }
+    },
+    "node_modules/tar-fs": {
+      "version": "3.1.2",
+      "resolved": "https://registry.npmjs.org/tar-fs/-/tar-fs-3.1.2.tgz",
+      "integrity": "sha512-QGxxTxxyleAdyM3kpFs14ymbYmNFrfY+pHj7Z8FgtbZ7w2//VAgLMac7sT6nRpIHjppXO2AwwEOg0bPFVRcmXw==",
+      "license": "MIT",
+      "dependencies": {
+        "pump": "^3.0.0",
+        "tar-stream": "^3.1.5"
+      },
+      "optionalDependencies": {
+        "bare-fs": "^4.0.1",
+        "bare-path": "^3.0.0"
+      }
+    },
+    "node_modules/tar-stream": {
+      "version": "3.1.8",
+      "resolved": "https://registry.npmjs.org/tar-stream/-/tar-stream-3.1.8.tgz",
+      "integrity": "sha512-U6QpVRyCGHva435KoNWy9PRoi2IFYCgtEhq9nmrPPpbRacPs9IH4aJ3gbrFC8dPcXvdSZ4XXfXT5Fshbp2MtlQ==",
+      "license": "MIT",
+      "dependencies": {
+        "b4a": "^1.6.4",
+        "bare-fs": "^4.5.5",
+        "fast-fifo": "^1.2.0",
+        "streamx": "^2.15.0"
+      }
+    },
+    "node_modules/teex": {
+      "version": "1.0.1",
+      "resolved": "https://registry.npmjs.org/teex/-/teex-1.0.1.tgz",
+      "integrity": "sha512-eYE6iEI62Ni1H8oIa7KlDU6uQBtqr4Eajni3wX7rpfXD8ysFx8z0+dri+KWEPWpBsxXfxu58x/0jvTVT1ekOSg==",
+      "license": "MIT",
+      "dependencies": {
+        "streamx": "^2.12.5"
+      }
+    },
+    "node_modules/text-decoder": {
+      "version": "1.2.7",
+      "resolved": "https://registry.npmjs.org/text-decoder/-/text-decoder-1.2.7.tgz",
+      "integrity": "sha512-vlLytXkeP4xvEq2otHeJfSQIRyWxo/oZGEbXrtEEF9Hnmrdly59sUbzZ/QgyWuLYHctCHxFF4tRQZNQ9k60ExQ==",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "b4a": "^1.6.4"
+      }
+    },
+    "node_modules/tslib": {
+      "version": "2.8.1",
+      "resolved": "https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz",
+      "integrity": "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==",
+      "license": "0BSD"
+    },
+    "node_modules/typed-query-selector": {
+      "version": "2.12.1",
+      "resolved": "https://registry.npmjs.org/typed-query-selector/-/typed-query-selector-2.12.1.tgz",
+      "integrity": "sha512-uzR+FzI8qrUEIu96oaeBJmd9E7CFEiQ3goA5qCVgc4s5llSubcfGHq9yUstZx/k4s9dXHVKsE35YWoFyvEqEHA==",
+      "license": "MIT"
+    },
+    "node_modules/undici-types": {
+      "version": "7.19.2",
+      "resolved": "https://registry.npmjs.org/undici-types/-/undici-types-7.19.2.tgz",
+      "integrity": "sha512-qYVnV5OEm2AW8cJMCpdV20CDyaN3g0AjDlOGf1OW4iaDEx8MwdtChUp4zu4H0VP3nDRF/8RKWH+IPp9uW0YGZg==",
+      "license": "MIT",
+      "optional": true
+    },
+    "node_modules/webdriver-bidi-protocol": {
+      "version": "0.4.1",
+      "resolved": "https://registry.npmjs.org/webdriver-bidi-protocol/-/webdriver-bidi-protocol-0.4.1.tgz",
+      "integrity": "sha512-ARrjNjtWRRs2w4Tk7nqrf2gBI0QXWuOmMCx2hU+1jUt6d00MjMxURrhxhGbrsoiZKJrhTSTzbIrc554iKI10qw==",
+      "license": "Apache-2.0"
+    },
+    "node_modules/wrap-ansi": {
+      "version": "7.0.0",
+      "resolved": "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-7.0.0.tgz",
+      "integrity": "sha512-YVGIj2kamLSTxw6NsZjoBxfSwsn0ycdesmc4p+Q21c5zPuZ1pl+NfxVdxPtdHvmNVOQ6XSYG4AUtyt/Fi7D16Q==",
+      "license": "MIT",
+      "dependencies": {
+        "ansi-styles": "^4.0.0",
+        "string-width": "^4.1.0",
+        "strip-ansi": "^6.0.0"
+      },
+      "engines": {
+        "node": ">=10"
+      },
+      "funding": {
+        "url": "https://github.com/chalk/wrap-ansi?sponsor=1"
+      }
+    },
+    "node_modules/wrappy": {
+      "version": "1.0.2",
+      "resolved": "https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz",
+      "integrity": "sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==",
+      "license": "ISC"
+    },
+    "node_modules/ws": {
+      "version": "8.20.0",
+      "resolved": "https://registry.npmjs.org/ws/-/ws-8.20.0.tgz",
+      "integrity": "sha512-sAt8BhgNbzCtgGbt2OxmpuryO63ZoDk/sqaB/znQm94T4fCEsy/yV+7CdC1kJhOU9lboAEU7R3kquuycDoibVA==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=10.0.0"
+      },
+      "peerDependencies": {
+        "bufferutil": "^4.0.1",
+        "utf-8-validate": ">=5.0.2"
+      },
+      "peerDependenciesMeta": {
+        "bufferutil": {
+          "optional": true
+        },
+        "utf-8-validate": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/y18n": {
+      "version": "5.0.8",
+      "resolved": "https://registry.npmjs.org/y18n/-/y18n-5.0.8.tgz",
+      "integrity": "sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==",
+      "license": "ISC",
+      "engines": {
+        "node": ">=10"
+      }
+    },
+    "node_modules/yargs": {
+      "version": "17.7.2",
+      "resolved": "https://registry.npmjs.org/yargs/-/yargs-17.7.2.tgz",
+      "integrity": "sha512-7dSzzRQ++CKnNI/krKnYRV7JKKPUXMEh61soaHKg9mrWEhzFWhFnxPxGl+69cD1Ou63C13NUPCnmIcrvqCuM6w==",
+      "license": "MIT",
+      "dependencies": {
+        "cliui": "^8.0.1",
+        "escalade": "^3.1.1",
+        "get-caller-file": "^2.0.5",
+        "require-directory": "^2.1.1",
+        "string-width": "^4.2.3",
+        "y18n": "^5.0.5",
+        "yargs-parser": "^21.1.1"
+      },
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/yargs-parser": {
+      "version": "21.1.1",
+      "resolved": "https://registry.npmjs.org/yargs-parser/-/yargs-parser-21.1.1.tgz",
+      "integrity": "sha512-tVpsJW7DdjecAiFpbIB1e3qxIQsE6NoPc5/eTdrbbIC4h0LVsWhnoa3g+m2HclBIujHzsxZ4VJVA+GUuc2/LBw==",
+      "license": "ISC",
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/yauzl": {
+      "version": "2.10.0",
+      "resolved": "https://registry.npmjs.org/yauzl/-/yauzl-2.10.0.tgz",
+      "integrity": "sha512-p4a9I6X6nu6IhoGmBqAcbJy1mlC4j27vEPZX9F4L4/vZT3Lyq1VkFHw/V/PUcB9Buo+DG3iHkT0x3Qya58zc3g==",
+      "license": "MIT",
+      "dependencies": {
+        "buffer-crc32": "~0.2.3",
+        "fd-slicer": "~1.1.0"
+      }
+    },
+    "node_modules/zod": {
+      "version": "3.25.76",
+      "resolved": "https://registry.npmjs.org/zod/-/zod-3.25.76.tgz",
+      "integrity": "sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==",
+      "license": "MIT",
+      "funding": {
+        "url": "https://github.com/sponsors/colinhacks"
+      }
+    }
+  }
+}
+END_FILE:package-lock.json
+# path: src/chatem/fetcher.py | lang: python | tokens: 4728 | size: 18913
+# imports: json, os, re, subprocess, sys, tempfile, dataclasses, dataclass,, typing, Optional, urllib.parse, urlparse, httpx, bs4, BeautifulSoup, exc, exc, your, e, e, your, e
+# functions: detect_provider, fetch_raw_html, _load_cookie_header, _project_root, fetch_with_browser, _extract_text_from_content_block, _messages_from_claude_conversation, _find_conversation_in_blob, _clean_text, _parse_claude_spa_dom, parse_claude_chat, parse_chatgpt_chat, parse_gemini_chat, _walk_for_text_pairs, _parse_html, fetch_chat, _try_parse_as_json
+BEGIN_FILE:src/chatem/fetcher.py
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from dataclasses import dataclass, field
+from typing import Optional
+from urllib.parse import urlparse
+
+import httpx
+from bs4 import BeautifulSoup
+
+
+@dataclass
+class Message:
+    role: str
+    content: str
+    model: Optional[str] = None
+
+
+@dataclass
+class RawChat:
+    title: Optional[str]
+    source_url: str
+    source_provider: str
+    messages: list[Message] = field(default_factory=list)
+
+
+def detect_provider(url: str) -> str:
+    if "claude.ai" in url:
+        return "claude"
+    if "chatgpt.com" in url or "chat.openai.com" in url:
+        return "chatgpt"
+    if "gemini.google.com" in url or "g.co/gemini" in url:
+        return "gemini"
+    return "unknown"
+
+
+def fetch_raw_html(url: str, cookie_header: Optional[str] = None) -> str:
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (X11; Linux x86_64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/124.0.0.0 Safari/537.36"
+        ),
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "Cache-Control": "no-cache",
+    }
+    if cookie_header:
+        headers["Cookie"] = cookie_header
+    with httpx.Client(follow_redirects=True, timeout=30, http2=True) as client:
+        resp = client.get(url, headers=headers)
+        resp.raise_for_status()
+        return resp.text
+
+
+def _load_cookie_header(url: str, cookies_path: str) -> Optional[str]:
+    if not os.path.exists(cookies_path):
+        return None
+
+    with open(cookies_path, "r", encoding="utf-8") as f:
+        raw = json.load(f)
+
+    if not isinstance(raw, list):
+        return None
+
+    parsed = urlparse(url)
+    host = parsed.hostname or ""
+    req_path = parsed.path or "/"
+
+    cookie_parts: list[str] = []
+    for item in raw:
+        if not isinstance(item, dict):
+            continue
+        name = str(item.get("name", "")).strip()
+        value = str(item.get("value", ""))
+        domain = str(item.get("domain", "")).lstrip(".")
+        path = str(item.get("path", "/")) or "/"
+        if not name:
+            continue
+        if domain and not (host == domain or host.endswith(f".{domain}")):
+            continue
+        if not req_path.startswith(path):
+            continue
+        cookie_parts.append(f"{name}={value}")
+
+    if not cookie_parts:
+        return None
+    return "; ".join(cookie_parts)
+
+
+def _project_root() -> str:
+    return os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+
+
+def fetch_with_browser(
+    url: str,
+    cookies_path: Optional[str],
+    browser_timeout_ms: int = 90000,
+) -> str:
+    script_path = os.path.join(_project_root(), "fetch.js")
+    if not os.path.exists(script_path):
+        raise RuntimeError("browser fetch helper script not found: fetch.js")
+
+    with tempfile.TemporaryDirectory(prefix="chatem_fetch_") as temp_dir:
+        out_path = os.path.join(temp_dir, "rendered.html")
+        json_out_path = os.path.join(temp_dir, "conversation.json")
+
+        cmd = [
+            "node",
+            script_path,
+            "--url",
+            url,
+            "--out",
+            out_path,
+            "--json-out",
+            json_out_path,
+            "--timeout",
+            str(browser_timeout_ms),
+            "--headless",
+            "true",
+        ]
+        if cookies_path:
+            cmd.extend(["--cookies", cookies_path])
+
+        try:
+            result = subprocess.run(
+                cmd,
+                check=True,
+                capture_output=True,
+                text=True,
+            )
+        except FileNotFoundError as exc:
+            raise RuntimeError(
+                "node is required for browser fetch but was not found on PATH"
+            ) from exc
+        except subprocess.CalledProcessError as exc:
+            details = exc.stderr.strip() or exc.stdout.strip() or "unknown error"
+            raise RuntimeError(f"browser fetch failed: {details}") from exc
+
+        if not os.path.exists(out_path):
+            output = result.stdout.strip() or "no output produced"
+            raise RuntimeError(f"browser fetch did not produce HTML: {output}")
+
+        if os.path.exists(json_out_path) and os.path.getsize(json_out_path) > 0:
+            with open(json_out_path, "r", encoding="utf-8", errors="replace") as f:
+                return f.read()
+
+        with open(out_path, "r", encoding="utf-8", errors="replace") as f:
+            return f.read()
+
+
+def _extract_text_from_content_block(block: "dict | str") -> str:
+    if isinstance(block, str):
+        return block
+    if not isinstance(block, dict):
+        return ""
+    block_type = block.get("type", "")
+    if block_type == "text":
+        return block.get("text", "")
+    if block_type in ("thinking", "tool_use", "tool_result"):
+        return ""
+    return block.get("text", "")
+
+
+def _messages_from_claude_conversation(conversation: dict) -> list[Message]:
+    messages = []
+    for turn in conversation.get("chat_messages", []):
+        role_raw = turn.get("sender", turn.get("role", ""))
+        role = "user" if role_raw in ("human", "user") else "assistant"
+
+        raw_content = turn.get("content", turn.get("text", ""))
+
+        if isinstance(raw_content, list):
+            parts = [_extract_text_from_content_block(b) for b in raw_content]
+            content = "\n".join(p for p in parts if p.strip())
+        elif isinstance(raw_content, str):
+            content = raw_content
+        else:
+            content = str(raw_content)
+
+        if content.strip():
+            messages.append(Message(role=role, content=content.strip()))
+    return messages
+
+
+def _find_conversation_in_blob(obj: object, depth: int = 0) -> Optional[dict]:
+    if depth > 10:
+        return None
+    if isinstance(obj, dict):
+        if "chat_messages" in obj:
+            return obj
+        for v in obj.values():
+            result = _find_conversation_in_blob(v, depth + 1)
+            if result:
+                return result
+    elif isinstance(obj, list):
+        for item in obj:
+            result = _find_conversation_in_blob(item, depth + 1)
+            if result:
+                return result
+    return None
+
+
+def _clean_text(el) -> str:
+    raw = el.get_text(separator=" ")
+    return re.sub(r"\s+", " ", raw).strip()
+
+
+def _parse_claude_spa_dom(soup: BeautifulSoup) -> list[Message]:
+    # claude share pages are a React SPA - data lives in the rendered DOM
+    # structure: flex-1 max-w-3xl mx-auto container holds all turn divs
+    # odd children = user turns (contain data-testid=user-message)
+    # even children = assistant turns (plain divs with rendered markdown)
+    container = soup.find(
+        "div",
+        class_=lambda c: c and "flex-1" in c and "max-w-3xl" in c and "mx-auto" in c,
+    )
+    if not container:
+        return []
+
+    conv_children = [c for c in container.children if hasattr(c, "name") and c.name]
+    if not conv_children:
+        return []
+
+    # first child is the actual conversation wrapper
+    conv_div = conv_children[0]
+    turns = [c for c in conv_div.children if hasattr(c, "name") and c.name]
+
+    messages = []
+    for turn in turns:
+        user_el = turn.find(attrs={"data-testid": "user-message"})
+        if user_el:
+            text = _clean_text(user_el)
+            if text:
+                messages.append(Message(role="user", content=text))
+        else:
+            # skip the "this is a copy of a chat" header banner
+            cls = " ".join(turn.get("class", []))
+            if "border-border" in cls:
+                continue
+            text = _clean_text(turn)
+            if text:
+                messages.append(Message(role="assistant", content=text))
+
+    return messages
+
+
+def parse_claude_chat(html: str, url: str) -> RawChat:
+    soup = BeautifulSoup(html, "html.parser")
+
+    title = None
+    title_tag = soup.find("title")
+    if title_tag:
+        title = title_tag.get_text(strip=True).replace(" - Claude", "").strip()
+
+    messages = []
+
+    next_data_tag = soup.find("script", {"id": "__NEXT_DATA__"})
+    if next_data_tag and next_data_tag.string:
+        try:
+            data = json.loads(next_data_tag.string)
+            conversation = _find_conversation_in_blob(data)
+            if conversation:
+                name = conversation.get("name") or conversation.get("title")
+                if name and not title:
+                    title = name
+                messages = _messages_from_claude_conversation(conversation)
+        except (json.JSONDecodeError, KeyError, TypeError):
+            pass
+
+    if not messages:
+        messages = _parse_claude_spa_dom(soup)
+
+    if not messages:
+        for turn_el in soup.select(
+            "[data-testid='human-turn'], [data-testid='ai-turn'], .human-turn, .ai-turn"
+        ):
+            testid = turn_el.get("data-testid", "") or ""
+            cls = " ".join(turn_el.get("class") or [])
+            role = "user" if ("human" in testid or "human" in cls) else "assistant"
+            text = _clean_text(turn_el)
+            if text:
+                messages.append(Message(role=role, content=text))
+
+    return RawChat(
+        title=title, source_url=url, source_provider="claude", messages=messages
+    )
+
+
+def parse_chatgpt_chat(html: str, url: str) -> RawChat:
+    soup = BeautifulSoup(html, "html.parser")
+
+    title = None
+    title_tag = soup.find("title")
+    if title_tag:
+        title = title_tag.get_text(strip=True).replace("- ChatGPT", "").strip()
+
+    messages = []
+
+    next_data_tag = soup.find("script", {"id": "__NEXT_DATA__"})
+    if next_data_tag and next_data_tag.string:
+        try:
+            data = json.loads(next_data_tag.string)
+            props = data.get("props", {}).get("pageProps", {})
+            shared = props.get("serverResponse", {}).get("data", {})
+            linear_conv = shared.get("linear_conversation", [])
+
+            if not title:
+                title = shared.get("title")
+
+            for node in linear_conv:
+                msg = node.get("message")
+                if not msg:
+                    continue
+                author_role = msg.get("author", {}).get("role", "")
+                if author_role not in ("user", "assistant"):
+                    continue
+                parts = msg.get("content", {}).get("parts", [])
+                content = "\n".join(str(p) for p in parts if p and str(p).strip())
+                if content.strip():
+                    role = "user" if author_role == "user" else "assistant"
+                    model_slug = msg.get("metadata", {}).get("model_slug")
+                    messages.append(
+                        Message(role=role, content=content.strip(), model=model_slug)
+                    )
+        except (json.JSONDecodeError, KeyError, TypeError):
+            pass
+
+    if not messages:
+        for article in soup.select("article[data-testid]"):
+            testid = article.get("data-testid", "")
+            if "conversation-turn" not in testid:
+                continue
+            role_el = article.select_one("[data-message-author-role]")
+            role_attr = role_el.get("data-message-author-role") if role_el else ""
+            role = "user" if role_attr == "user" else "assistant"
+            content = article.get_text(separator="\n", strip=True)
+            if content:
+                messages.append(Message(role=role, content=content))
+
+    return RawChat(
+        title=title, source_url=url, source_provider="chatgpt", messages=messages
+    )
+
+
+def parse_gemini_chat(html: str, url: str) -> RawChat:
+    soup = BeautifulSoup(html, "html.parser")
+
+    title = None
+    title_tag = soup.find("title")
+    if title_tag:
+        title = title_tag.get_text(strip=True).replace("- Gemini", "").strip()
+
+    messages = []
+
+    for script in soup.find_all("script"):
+        text = script.string or ""
+        if "AF_initDataCallback" in text:
+            match = re.search(
+                r"AF_initDataCallback\(\{[^{]*data:(.*?),\s*sideChannel",
+                text,
+                re.DOTALL,
+            )
+            if match:
+                try:
+                    blob = json.loads(match.group(1))
+                    turns = _walk_for_text_pairs(blob)
+                    for role, content in turns:
+                        if content.strip():
+                            messages.append(Message(role=role, content=content.strip()))
+                except (json.JSONDecodeError, TypeError):
+                    pass
+
+    if not messages:
+        for el in soup.select(
+            ".model-response-text, .user-query-text, .query-text, .response-text"
+        ):
+            classes = " ".join(el.get("class", []))
+            role = "user" if ("user" in classes or "query" in classes) else "assistant"
+            content = el.get_text(separator="\n", strip=True)
+            if content:
+                messages.append(Message(role=role, content=content))
+
+    return RawChat(
+        title=title, source_url=url, source_provider="gemini", messages=messages
+    )
+
+
+def _walk_for_text_pairs(obj: object, depth: int = 0) -> list[tuple[str, str]]:
+    results: list[tuple[str, str]] = []
+    if depth > 12:
+        return results
+    if isinstance(obj, list):
+        for item in obj:
+            results.extend(_walk_for_text_pairs(item, depth + 1))
+    elif isinstance(obj, dict):
+        for v in obj.values():
+            results.extend(_walk_for_text_pairs(v, depth + 1))
+    return results
+
+
+def _parse_html(html: str, url: str, provider: str) -> RawChat:
+    if provider == "claude":
+        return parse_claude_chat(html, url)
+    elif provider == "chatgpt":
+        return parse_chatgpt_chat(html, url)
+    elif provider == "gemini":
+        return parse_gemini_chat(html, url)
+    else:
+        soup = BeautifulSoup(html, "html.parser")
+        text = soup.get_text(separator="\n", strip=True)
+        return RawChat(
+            title=None,
+            source_url=url,
+            source_provider="unknown",
+            messages=[Message(role="assistant", content=text)],
+        )
+
+
+CLAUDE_BLOCK_HINT = """\
+claude.ai blocks automated HTTP requests (Cloudflare protection).
+
+To use a Claude share link, save the page from your browser first:
+  1. Open the share URL in Chrome or Firefox
+  2. Press Ctrl+S (or Cmd+S) and save as "Webpage, Complete" or "Webpage, HTML Only"
+  3. Run: uv run main.py <url> --file path/to/saved.html
+
+Or pipe it directly:
+  cat saved.html | uv run main.py <url> --stdin
+"""
+
+
+def fetch_chat(
+    url: str,
+    file_path: Optional[str] = None,
+    from_stdin: bool = False,
+    debug_html: bool = False,
+    cookies_path: Optional[str] = None,
+    use_browser: bool = False,
+) -> RawChat:
+    provider = detect_provider(url)
+
+    if from_stdin:
+        html = sys.stdin.read()
+    elif file_path:
+        with open(file_path, "r", encoding="utf-8", errors="replace") as f:
+            html = f.read()
+    else:
+        env_cookies = os.environ.get("COOKIES_FILE")
+        resolved_cookies_path = cookies_path or env_cookies
+        auto_browser = use_browser or (
+            provider == "claude" and resolved_cookies_path and os.path.exists(resolved_cookies_path)
+        )
+
+        if auto_browser:
+            try:
+                html = fetch_with_browser(url, resolved_cookies_path)
+            except RuntimeError as e:
+                if provider == "claude":
+                    raise RuntimeError(f"{e}\n\n{CLAUDE_BLOCK_HINT}") from e
+                raise
+        else:
+            cookie_header = None
+            if resolved_cookies_path:
+                try:
+                    cookie_header = _load_cookie_header(url, resolved_cookies_path)
+                except (json.JSONDecodeError, OSError):
+                    cookie_header = None
+
+            try:
+                html = fetch_raw_html(url, cookie_header=cookie_header)
+            except httpx.HTTPStatusError as e:
+                if e.response.status_code == 403 and resolved_cookies_path:
+                    try:
+                        html = fetch_with_browser(url, resolved_cookies_path)
+                    except RuntimeError:
+                        if provider == "claude":
+                            raise RuntimeError(CLAUDE_BLOCK_HINT) from e
+                        raise
+                elif e.response.status_code == 403:
+                    raise RuntimeError(
+                        f"{url} returned 403. The site may block automated requests.\n"
+                        "Try saving the page from your browser and using --file path/to/saved.html"
+                    ) from e
+                else:
+                    raise
+
+        if provider == "claude" and not html.strip():
+            raise RuntimeError(CLAUDE_BLOCK_HINT)
+
+    if debug_html:
+        debug_path = "/tmp/chatem_debug.html"
+        with open(debug_path, "w", encoding="utf-8") as f:
+            f.write(html)
+        print(f"raw HTML written to {debug_path}")
+
+    json_result = _try_parse_as_json(html, url, provider)
+    if json_result:
+        return json_result
+
+    return _parse_html(html, url, provider)
+
+
+def _try_parse_as_json(raw: str, url: str, provider: str) -> Optional[RawChat]:
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError:
+        return None
+
+    if provider == "claude":
+        conversation = _find_conversation_in_blob(data)
+        if conversation:
+            title = conversation.get("name") or conversation.get("title")
+            messages = _messages_from_claude_conversation(conversation)
+            return RawChat(
+                title=title,
+                source_url=url,
+                source_provider="claude",
+                messages=messages,
+            )
+
+    if provider == "chatgpt":
+        linear_conv = None
+        title = None
+        if isinstance(data, dict):
+            linear_conv = data.get("linear_conversation")
+            title = data.get("title")
+        if linear_conv:
+            messages = []
+            for node in linear_conv:
+                msg = node.get("message")
+                if not msg:
+                    continue
+                author_role = msg.get("author", {}).get("role", "")
+                if author_role not in ("user", "assistant"):
+                    continue
+                parts = msg.get("content", {}).get("parts", [])
+                content = "\n".join(str(p) for p in parts if p and str(p).strip())
+                if content.strip():
+                    role = "user" if author_role == "user" else "assistant"
+                    messages.append(Message(role=role, content=content.strip()))
+            if messages:
+                return RawChat(
+                    title=title,
+                    source_url=url,
+                    source_provider="chatgpt",
+                    messages=messages,
+                )
+
+    return None
+END_FILE:src/chatem/fetcher.py
+# path: artifact_fetcher.js | lang: javascript | tokens: 4227 | size: 16911
+# functions: getArg, sanitizeFilename, guessExtension, withUniquePath, downloadFile, isArtifactUrl, extractArtifactsFromJson, walk, extractFilesFromBashCommand, extractInlineArtifactsFromConversationJson
+BEGIN_FILE:artifact_fetcher.js
+/**
+ * artifact_fetcher.js
+ *
+ * Fetches a Claude chat page, intercepts file/artifact download URLs
+ * from network responses, and downloads them to a local output directory.
+ *
+ * Usage:
+ *   node artifact_fetcher.js --url <chat_url> --cookies ./cookies.json --out ./artifacts/
+ */
+
+const puppeteer = require("puppeteer");
+const fs = require("fs");
+const path = require("path");
+const https = require("https");
+const http = require("http");
+const { URL } = require("url");
+
+const getArg = (args, name, fallback = null) => {
+  const idx = args.indexOf(name);
+  if (idx === -1 || idx + 1 >= args.length) return fallback;
+  return args[idx + 1];
+};
+
+const args = process.argv.slice(2);
+const chatUrl = getArg(args, "--url", args[0]);
+const cookiesPath = getArg(args, "--cookies", "./cookies.json");
+const outDir = getArg(args, "--out", "./artifacts");
+const timeout = Number(getArg(args, "--timeout", "90000"));
+const waitMs = Number(getArg(args, "--wait-ms", "8000"));
+const headless = getArg(args, "--headless", "true") !== "false";
+const metaOut = getArg(args, "--meta-out", "");
+
+if (!chatUrl) {
+  console.error("missing --url");
+  process.exit(1);
+}
+
+fs.mkdirSync(outDir, { recursive: true });
+
+function sanitizeFilename(name) {
+  return (name || "").replace(/[^a-zA-Z0-9._\-]/g, "_").slice(0, 200) || "file";
+}
+
+function guessExtension(contentType, url) {
+  const map = {
+    "application/pdf": ".pdf",
+    "text/plain": ".txt",
+    "text/markdown": ".md",
+    "text/html": ".html",
+    "text/css": ".css",
+    "text/javascript": ".js",
+    "application/javascript": ".js",
+    "application/json": ".json",
+    "application/zip": ".zip",
+    "image/png": ".png",
+    "image/jpeg": ".jpg",
+    "image/gif": ".gif",
+    "image/svg+xml": ".svg",
+    "application/octet-stream": ".bin",
+  };
+  for (const [mime, ext] of Object.entries(map)) {
+    if (contentType && contentType.includes(mime)) return ext;
+  }
+  try {
+    const u = new URL(url);
+    const parts = u.pathname.split(".");
+    if (parts.length > 1) return "." + parts[parts.length - 1].split("?")[0];
+  } catch (_) {}
+  return ".bin";
+}
+
+function withUniquePath(destPath) {
+  if (!fs.existsSync(destPath)) return destPath;
+  const dir = path.dirname(destPath);
+  const ext = path.extname(destPath);
+  const base = path.basename(destPath, ext);
+  let i = 1;
+  let candidate = path.join(dir, `${base}-${i}${ext}`);
+  while (fs.existsSync(candidate)) {
+    i += 1;
+    candidate = path.join(dir, `${base}-${i}${ext}`);
+  }
+  return candidate;
+}
+
+function downloadFile(url, destPath, cookies) {
+  return new Promise((resolve, reject) => {
+    const cookieHeader = cookies.map((c) => `${c.name}=${c.value}`).join("; ");
+    const parsedUrl = new URL(url);
+    const lib = parsedUrl.protocol === "https:" ? https : http;
+
+    const req = lib.get(
+      url,
+      {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          Cookie: cookieHeader,
+        },
+      },
+      (res) => {
+        if (res.statusCode === 301 || res.statusCode === 302) {
+          const loc = res.headers.location || "";
+          const redirected = new URL(loc, url).toString();
+          return downloadFile(redirected, destPath, cookies).then(resolve).catch(reject);
+        }
+        if (res.statusCode !== 200) {
+          return reject(new Error(`HTTP ${res.statusCode} for ${url}`));
+        }
+        const stream = fs.createWriteStream(destPath);
+        res.pipe(stream);
+        stream.on("finish", resolve);
+        stream.on("error", reject);
+      }
+    );
+    req.on("error", reject);
+  });
+}
+
+const ARTIFACT_URL_PATTERNS = [
+  /\/api\/organizations\/[^/]+\/files\/[^/]+\/download/,
+  /\/api\/[^/]+\/files\/[^"'\s]+/,
+  /files\.anthropic\.com/,
+  /s3\.amazonaws\.com.*\/(.*\.(?:pdf|zip|png|jpg|jpeg|gif|svg|txt|md|py|js|ts|json|csv|html|css|sh|go|rs|rb|java|cpp|c|h))/i,
+  /cloudfront\.net.*\/(.*\.(?:pdf|zip|png|jpg|jpeg|gif|svg|txt|md|py|js|ts|json|csv|html|css))/i,
+];
+
+function isArtifactUrl(url) {
+  return ARTIFACT_URL_PATTERNS.some((p) => p.test(url));
+}
+
+function extractArtifactsFromJson(jsonText) {
+  const results = [];
+  let blob;
+  try {
+    blob = JSON.parse(jsonText);
+  } catch (_) {
+    return results;
+  }
+
+  const walk = (obj, depth = 0) => {
+    if (!obj || depth > 15) return;
+
+    if (Array.isArray(obj)) {
+      obj.forEach((item) => walk(item, depth + 1));
+      return;
+    }
+
+    if (typeof obj === "object") {
+      if (obj.file_name && obj.download_url) {
+        results.push({
+          filename: obj.file_name,
+          url: obj.download_url,
+          type: obj.file_type || obj.content_type || "",
+        });
+      }
+      if (obj.type === "tool_result" && Array.isArray(obj.content)) {
+        obj.content.forEach((c) => {
+          if (c.type === "document" && c.source?.url) {
+            results.push({
+              filename: c.title || "document",
+              url: c.source.url,
+              type: "",
+            });
+          }
+        });
+      }
+      if (obj.files && Array.isArray(obj.files)) {
+        obj.files.forEach((f) => {
+          if (f.url || f.download_url) {
+            results.push({
+              filename: f.file_name || f.name || "file",
+              url: f.url || f.download_url,
+              type: f.file_type || f.content_type || "",
+            });
+          }
+        });
+      }
+      Object.values(obj).forEach((v) => walk(v, depth + 1));
+    }
+  };
+
+  walk(blob);
+  return results;
+}
+
+function extractFilesFromBashCommand(command) {
+  const files = [];
+  if (!command || typeof command !== "string") return files;
+
+  const patterns = [
+    /cat\s+>\s*([^\s]+)\s*<<\s*['"]?([A-Za-z0-9_]+)['"]?\n([\s\S]*?)\n\2/g,
+    /cat\s*<<\s*['"]?([A-Za-z0-9_]+)['"]?\s*>\s*([^\s]+)\n([\s\S]*?)\n\1/g,
+  ];
+
+  for (const re of patterns) {
+    let match;
+    while ((match = re.exec(command)) !== null) {
+      const first = match[1] || "";
+      const second = match[2] || "";
+      const third = match[3] || "";
+
+      let filePath = "";
+      let content = "";
+      if (re === patterns[0]) {
+        filePath = first;
+        content = third;
+      } else {
+        filePath = second;
+        content = third;
+      }
+
+      const cleanPath = String(filePath).replace(/^['"]|['"]$/g, "");
+      if (!cleanPath || !content) continue;
+
+      files.push({
+        filename: path.basename(cleanPath),
+        content,
+        source: "conversation_json:bash_heredoc",
+        original_path: cleanPath,
+      });
+    }
+  }
+
+  return files;
+}
+
+function extractInlineArtifactsFromConversationJson(jsonText) {
+  const inlineFiles = [];
+  const placeholders = [];
+
+  let blob;
+  try {
+    blob = JSON.parse(jsonText);
+  } catch (_) {
+    return { inlineFiles, placeholders };
+  }
+
+  const chatMessages = Array.isArray(blob?.chat_messages) ? blob.chat_messages : [];
+
+  for (const msg of chatMessages) {
+    const blocks = Array.isArray(msg?.content) ? msg.content : [];
+    for (const block of blocks) {
+      if (!block || typeof block !== "object") continue;
+
+      if (block.type === "tool_use" && block.name === "create_file") {
+        const input = block.input || {};
+        const fileText = input.file_text;
+        const rawPath = input.path || input.filename || input.file_name || "";
+        if (typeof fileText === "string" && fileText.length > 0 && rawPath) {
+          inlineFiles.push({
+            filename: path.basename(String(rawPath)),
+            content: fileText,
+            source: "conversation_json:create_file",
+            original_path: String(rawPath),
+          });
+        }
+      }
+
+      if (block.type === "tool_use" && block.name === "bash_tool") {
+        const command = block?.input?.command || "";
+        inlineFiles.push(...extractFilesFromBashCommand(command));
+      }
+
+      if (block.type === "tool_result" && Array.isArray(block.content)) {
+        for (const c of block.content) {
+          if (c?.type === "local_resource" && c?.file_path) {
+            placeholders.push({
+              filename: path.basename(String(c.file_path)),
+              source: "conversation_json:local_resource_ref",
+              original_path: String(c.file_path),
+              note: "Resource reference found in conversation JSON; raw bytes not included.",
+            });
+          }
+        }
+      }
+    }
+  }
+
+  return { inlineFiles, placeholders };
+}
+
+(async () => {
+  const loadedCookies = fs.existsSync(cookiesPath)
+    ? JSON.parse(fs.readFileSync(cookiesPath, "utf-8"))
+    : [];
+
+  const browser = await puppeteer.launch({
+    headless,
+    args: [
+      "--no-sandbox",
+      "--disable-setuid-sandbox",
+      "--disable-blink-features=AutomationControlled",
+    ],
+  });
+
+  const collectedUrls = new Map();
+  const inlineArtifacts = [];
+  const placeholderArtifacts = [];
+  let latestConversationJson = "";
+
+  try {
+    const page = await browser.newPage();
+    await page.setUserAgent(
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    );
+    await page.setViewport({ width: 1366, height: 900 });
+    await page.evaluateOnNewDocument(() => {
+      Object.defineProperty(navigator, "webdriver", { get: () => undefined });
+    });
+
+    page.on("response", async (resp) => {
+      try {
+        const url = resp.url();
+        const ct = (resp.headers()["content-type"] || "").toLowerCase();
+        const cd = resp.headers()["content-disposition"] || "";
+
+        if (cd.includes("attachment") || cd.includes("filename")) {
+          const fnMatch = cd.match(/filename[^;=\n]*=["']?([^"';\n]+)/i);
+          const filename = fnMatch ? fnMatch[1].trim() : sanitizeFilename(url);
+          collectedUrls.set(url, { filename, type: ct });
+        }
+
+        if (ct.includes("json")) {
+          const text = await resp.text().catch(() => "");
+          if (
+            text.includes("download_url") ||
+            text.includes("file_name") ||
+            text.includes('"files"') ||
+            text.includes('"chat_messages"')
+          ) {
+            const extracted = extractArtifactsFromJson(text);
+            extracted.forEach(({ filename, url: fileUrl, type }) => {
+              if (fileUrl) collectedUrls.set(fileUrl, { filename, type });
+            });
+
+            if (text.includes('"chat_messages"')) {
+              latestConversationJson = text;
+            }
+          }
+        }
+
+        if (isArtifactUrl(url) && !collectedUrls.has(url)) {
+          const ext = guessExtension(ct, url);
+          const urlPath = new URL(url).pathname;
+          const nameFromPath = urlPath.split("/").pop() || `artifact${ext}`;
+          collectedUrls.set(url, { filename: nameFromPath, type: ct });
+        }
+      } catch (_) {}
+    });
+
+    if (loadedCookies.length) await page.setCookie(...loadedCookies);
+
+    await page.goto(chatUrl, { waitUntil: "networkidle2", timeout });
+    await page
+      .waitForSelector(
+        "[data-testid='user-message'], [data-testid='human-turn'], article[data-testid]",
+        { timeout: Math.min(timeout, 20000) }
+      )
+      .catch(() => {});
+    await new Promise((r) => setTimeout(r, waitMs));
+
+    const domArtifacts = await page.evaluate(() => {
+      const results = [];
+      const hidden = [];
+
+      document.querySelectorAll("pre code, .code-block code").forEach((el, i) => {
+        const lang = el.className.match(/language-(\w+)/)?.[1] || "txt";
+        const content = el.textContent || "";
+        if (content.trim().length > 50) {
+          results.push({ index: i, lang, content: content.trim() });
+        }
+      });
+
+      document
+        .querySelectorAll("[data-testid='artifact-content'], .artifact-panel")
+        .forEach((el, i) => {
+          const title =
+            el
+              .closest("[data-testid]")
+              ?.querySelector("h1,h2,h3,h4,span.font-medium")
+              ?.textContent?.trim() || `artifact_${i}`;
+          const content = el.textContent || "";
+          if (content.trim()) {
+            results.push({
+              index: `art_${i}`,
+              lang: "txt",
+              content: content.trim(),
+              title,
+            });
+          }
+        });
+
+      document.querySelectorAll("[data-testid='file-thumbnail'] h3").forEach((el, i) => {
+        const title = (el.textContent || "").trim();
+        if (title.toLowerCase().includes("files hidden in shared chats")) {
+          hidden.push({
+            index: i,
+            title,
+          });
+        }
+      });
+
+      return { results, hidden };
+    });
+
+    if (latestConversationJson) {
+      const extracted = extractInlineArtifactsFromConversationJson(latestConversationJson);
+      inlineArtifacts.push(...extracted.inlineFiles);
+      placeholderArtifacts.push(...extracted.placeholders);
+    }
+
+    if (inlineArtifacts.length === 0) {
+      inlineArtifacts.push(...domArtifacts.results);
+    }
+
+    for (const item of domArtifacts.hidden) {
+      placeholderArtifacts.push({
+        filename: `user_hidden_attachment_${item.index + 1}.txt`,
+        source: "dom:hidden_shared_attachment",
+        note: `${item.title}. Shared snapshots do not expose raw file bytes for this upload.`,
+      });
+    }
+  } finally {
+    await browser.close();
+  }
+
+  const manifest = [];
+  let downloadCount = 0;
+
+  for (const [url, { filename, type }] of collectedUrls.entries()) {
+    const ext = guessExtension(type, url);
+    const nameWithExt = filename.includes(".") ? filename : filename + ext;
+    const safeName = sanitizeFilename(nameWithExt);
+    const uniquePath = withUniquePath(path.join(outDir, safeName));
+    const uniqueName = path.basename(uniquePath);
+
+    try {
+      await downloadFile(url, uniquePath, loadedCookies);
+      console.log(`downloaded: ${uniqueName}`);
+      manifest.push({ filename: uniqueName, source_url: url, type, path: uniquePath });
+      downloadCount++;
+    } catch (e) {
+      console.error(`failed: ${uniqueName} — ${e.message}`);
+    }
+  }
+
+  for (const art of inlineArtifacts) {
+    const extMap = {
+      javascript: ".js",
+      typescript: ".ts",
+      python: ".py",
+      bash: ".sh",
+      shell: ".sh",
+      html: ".html",
+      css: ".css",
+      json: ".json",
+      markdown: ".md",
+      md: ".md",
+      sql: ".sql",
+      go: ".go",
+      rust: ".rs",
+      ruby: ".rb",
+      java: ".java",
+      cpp: ".cpp",
+      c: ".c",
+      txt: ".txt",
+    };
+    const ext = extMap[art.lang] || path.extname(art.filename || "") || ".txt";
+    const defaultName = art.filename || art.title || `code_block_${art.index}`;
+    const hasExt = String(defaultName).includes(".");
+    const name = sanitizeFilename(hasExt ? defaultName : `${defaultName}${ext}`);
+    const uniquePath = withUniquePath(path.join(outDir, name));
+    const uniqueName = path.basename(uniquePath);
+    fs.writeFileSync(uniquePath, art.content, "utf-8");
+    console.log(`saved inline: ${uniqueName}`);
+    manifest.push({
+      filename: uniqueName,
+      source: art.source || "dom",
+      type: art.lang || "txt",
+      original_path: art.original_path || null,
+      path: uniquePath,
+    });
+    downloadCount++;
+  }
+
+  const inlineBasenames = new Set(
+    inlineArtifacts.map((a) => path.basename(String(a.filename || ""))).filter(Boolean)
+  );
+  const dedupedPlaceholders = [];
+  const seenPlaceholderKeys = new Set();
+  for (const ph of placeholderArtifacts) {
+    const base = path.basename(String(ph.filename || ph.original_path || ""));
+    if (base && inlineBasenames.has(base)) continue;
+    const key = String(ph.original_path || ph.filename || ph.note || "");
+    if (!key || seenPlaceholderKeys.has(key)) continue;
+    seenPlaceholderKeys.add(key);
+    dedupedPlaceholders.push(ph);
+  }
+
+  for (const ph of dedupedPlaceholders) {
+    const name = sanitizeFilename(ph.filename || "hidden_attachment.txt");
+    const uniquePath = withUniquePath(path.join(outDir, name));
+    const uniqueName = path.basename(uniquePath);
+    const note = [
+      "This attachment/artifact was referenced but raw file bytes were not available in the shared snapshot.",
+      ph.note || "",
+      ph.original_path ? `Original path/reference: ${ph.original_path}` : "",
+    ]
+      .filter(Boolean)
+      .join("\n");
+    fs.writeFileSync(uniquePath, `${note}\n`, "utf-8");
+    manifest.push({
+      filename: uniqueName,
+      source: ph.source || "placeholder",
+      type: "text/plain",
+      original_path: ph.original_path || null,
+      path: uniquePath,
+    });
+    console.log(`saved placeholder: ${uniqueName}`);
+    downloadCount++;
+  }
+
+  if (metaOut) {
+    fs.writeFileSync(metaOut, JSON.stringify(manifest, null, 2), "utf-8");
+    console.log(`manifest: ${metaOut}`);
+  }
+
+  console.log(`\ntotal artifacts saved: ${downloadCount}`);
+  if (downloadCount === 0) {
+    console.log("(no downloadable files found — Claude may not have generated any files in this chat)");
+  }
+})();
+END_FILE:artifact_fetcher.js
+# path: main.py | lang: python | tokens: 1707 | size: 6830
+# imports: argparse, os, sys, dotenv, load_dotenv, rich.console, Console, rich.progress, Progress,, chatem.compressor, compress, chatem.artifacts, fetch_artifacts_for_chat, chatem.fetcher, fetch_chat, chatem.writer, write_output, a, stdin, your, {chat.source_provider}[/dim]"
+# functions: validate_env, main
+BEGIN_FILE:main.py
+import argparse
+import os
+import sys
+
+from dotenv import load_dotenv
+from rich.console import Console
+from rich.progress import Progress, SpinnerColumn, TextColumn
+
+load_dotenv()
+
+from chatem.compressor import compress
+from chatem.artifacts import fetch_artifacts_for_chat
+from chatem.fetcher import fetch_chat
+from chatem.writer import write_output
+
+console = Console()
+
+
+def validate_env(provider: str) -> None:
+    key_map = {
+        "claude": "ANTHROPIC_API_KEY",
+        "openai": "OPENAI_API_KEY",
+        "gemini": "GEMINI_API_KEY",
+    }
+    key = key_map.get(provider)
+    if key and not os.environ.get(key):
+        console.print(f"[red]missing env var {key} for provider '{provider}'[/red]")
+        console.print("copy env.example to .env and fill in your keys")
+        sys.exit(1)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        prog="chatem",
+        description="convert a public AI chat share link to a compressed markdown file",
+    )
+    parser.add_argument(
+        "url",
+        nargs="?",
+        default=os.environ.get("TEST_URL"),
+        help="public share URL of the chat (defaults to TEST_URL env var if omitted)",
+    )
+    parser.add_argument(
+        "--provider",
+        choices=["claude", "openai", "gemini"],
+        default=os.environ.get("DEFAULT_PROVIDER", "claude"),
+        help="LLM provider to use for compression (default: claude)",
+    )
+    parser.add_argument(
+        "--model",
+        default=None,
+        help="specific model to use (overrides provider default)",
+    )
+    parser.add_argument(
+        "--detail",
+        choices=["low", "medium", "high"],
+        default="medium",
+        help="compression detail level (default: medium)",
+    )
+    parser.add_argument(
+        "--out",
+        default=os.path.expanduser("~/Documents/chat-memory"),
+        help="output root directory (default: ~/Documents/chat-memory)",
+    )
+    parser.add_argument(
+        "--file",
+        default=None,
+        metavar="PATH",
+        help="read HTML from a saved file instead of fetching the URL",
+    )
+    parser.add_argument(
+        "--stdin",
+        action="store_true",
+        help="read HTML from stdin instead of fetching the URL",
+    )
+    parser.add_argument(
+        "--debug-html",
+        action="store_true",
+        help="save raw HTML to /tmp/chatem_debug.html before parsing",
+    )
+    parser.add_argument(
+        "--dump-raw",
+        action="store_true",
+        help="print parsed messages and exit without compressing",
+    )
+    parser.add_argument(
+        "--cookies",
+        default=os.environ.get("COOKIES_FILE", "cookies.json"),
+        metavar="PATH",
+        help="cookie jar JSON path used for protected/CSR pages (default: cookies.json)",
+    )
+    parser.add_argument(
+        "--browser-fetch",
+        action="store_true",
+        help="always use headless browser fetch (recommended for Cloudflare-protected sites)",
+    )
+    parser.add_argument(
+        "--artifacts",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="fetch Claude artifacts/files into a folder next to the markdown output (default: enabled)",
+    )
+    parser.add_argument(
+        "--artifact-timeout-ms",
+        type=int,
+        default=90000,
+        help="artifact fetch browser timeout in milliseconds (default: 90000)",
+    )
+    parser.add_argument(
+        "--artifact-wait-ms",
+        type=int,
+        default=8000,
+        help="artifact fetch post-load wait in milliseconds (default: 8000)",
+    )
+
+    args = parser.parse_args()
+
+    if not args.url:
+        console.print("[red]missing chat URL[/red]")
+        console.print("pass URL as an argument or set TEST_URL in your .env")
+        sys.exit(1)
+
+    validate_env(args.provider)
+
+    with Progress(
+        SpinnerColumn(),
+        TextColumn("[progress.description]{task.description}"),
+        console=console,
+        transient=True,
+    ) as progress:
+        progress.add_task("fetching chat...", total=None)
+        try:
+            chat = fetch_chat(
+                args.url,
+                file_path=args.file,
+                from_stdin=args.stdin,
+                debug_html=args.debug_html,
+                cookies_path=args.cookies,
+                use_browser=args.browser_fetch,
+            )
+        except RuntimeError as e:
+            console.print(f"[red]{e}[/red]")
+            sys.exit(1)
+
+    if not chat.messages:
+        console.print("[red]no messages found in the parsed HTML[/red]")
+        if not args.file and not args.stdin:
+            console.print(
+                "save the page from your browser and use --file path/to/saved.html"
+            )
+        else:
+            console.print(
+                "run with --debug-html to inspect the raw HTML at /tmp/chatem_debug.html"
+            )
+        sys.exit(1)
+
+    console.print(
+        f"[dim]found {len(chat.messages)} messages from {chat.source_provider}[/dim]"
+    )
+
+    if args.dump_raw:
+        for i, msg in enumerate(chat.messages):
+            console.rule(f"{msg.role} [{i + 1}]")
+            console.print(msg.content[:500] + ("..." if len(msg.content) > 500 else ""))
+        sys.exit(0)
+
+    with Progress(
+        SpinnerColumn(),
+        TextColumn("[progress.description]{task.description}"),
+        console=console,
+        transient=True,
+    ) as progress:
+        progress.add_task(
+            f"compressing with {args.provider} ({args.detail} detail)...", total=None
+        )
+        compressed = compress(
+            chat, provider=args.provider, model=args.model, detail=args.detail
+        )
+
+    filepath = write_output(chat, compressed, detail=args.detail, out_dir=args.out)
+
+    console.print(f"[green]saved:[/green] {filepath}")
+    console.print(f"[dim]model: {compressed.model_used}[/dim]")
+
+    if args.artifacts and chat.source_provider == "claude":
+        with Progress(
+            SpinnerColumn(),
+            TextColumn("[progress.description]{task.description}"),
+            console=console,
+            transient=True,
+        ) as progress:
+            progress.add_task("fetching artifacts...", total=None)
+            try:
+                artifacts = fetch_artifacts_for_chat(
+                    url=args.url,
+                    cookies_path=args.cookies,
+                    markdown_path=filepath,
+                    timeout_ms=args.artifact_timeout_ms,
+                    wait_ms=args.artifact_wait_ms,
+                )
+                console.print(
+                    f"[green]artifacts:[/green] {artifacts.out_dir} ({artifacts.count} files)"
+                )
+                console.print(f"[dim]manifest: {artifacts.manifest_path}[/dim]")
+            except RuntimeError as e:
+                console.print(f"[yellow]artifact fetch skipped:[/yellow] {e}")
+
+
+if __name__ == "__main__":
+    main()
+END_FILE:main.py
+# path: cookies.json | lang: json | tokens: 1277 | size: 5109
+BEGIN_FILE:cookies.json
+[
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1776705452.14225,
+    "hostOnly": false,
+    "httpOnly": true,
+    "name": "__cf_bm",
+    "path": "/",
+    "sameSite": "unspecified",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "vh7YzTtVXUHDUBUhRXKlpvTmxRGvRcAmPkhx7V7phVI-1776703649.1655374-1.0.1.1-HuU7xtZB8K296_DD0fGkL8dqlcWx2204qC6gw6Vjz4B2_AMVKTRAbitBV9XfFyP1v7SzKGM2iKHuICljvu4qYyECACWDdJFkoWmncXeCDfJw6rbLWZ2biwDLOFM..fqw"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1791537121.62111,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "__ssid",
+    "path": "/",
+    "sameSite": "unspecified",
+    "secure": false,
+    "session": false,
+    "storeId": "0",
+    "value": "6b9bffa9-1649-4817-86b2-30fa7ce7d894"
+  },
+  {
+    "domain": ".claude.ai",
+    "hostOnly": false,
+    "httpOnly": true,
+    "name": "_cfuvid",
+    "path": "/",
+    "sameSite": "no_restriction",
+    "secure": true,
+    "session": true,
+    "storeId": "0",
+    "value": "oIzyt0xPMBs9AXs61JG5O.amObVxBHCvdY4qI2n5HMA-1776699886.0556915-1.0.1.1-Jpi_2OovlOMvQu3FgDTIHf_v1wzGxxgaS2xsVp05GrM"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1779099290.742379,
+    "hostOnly": false,
+    "httpOnly": true,
+    "name": "ARID",
+    "path": "/fc",
+    "sameSite": "strict",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "CUa3KdiZ41AWjWzwOIO2/vfxfOQ/y+h9pU0yh8z48xSPAvcC6JcmCuO1dej1PADdN3lq9k8UBhNHUp64oblXlaPGwJgH7jY7Gr1EEJJTRpJRNWZjgh4Xo1mNVE8hyE1wTmdZrmG72MQhGBi3VI/Y4PzznLNey5Q=**s5GVQHIeDj1XUNPN"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1792251896.574004,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "CH-prefers-color-scheme",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "dark"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1792251911.151319,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "intercom-device-id-lupk8zyo",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "699b1456-e2ed-47b2-a680-d0ca6076013a"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1777909512,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "intercom-session-lupk8zyo",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "SG1xVmFoZ3U1QWUwcnllMU15Vzd6c2w1VjJ4bW45M3kzWVdMVXNVSDBXSkEzdStyNFN2b0hhMlZPTUtYam5Rck9CbHJvdlovZ3JsSGk2QTJualQvSnZsWjVERVB2OWdaSm1mQzdPS043L0FJTE11Kzc1dDJzaUY3MkxiaDFVRHFqbnVPT3BDbjdWZVk2eEVMMjRHOGwwVTA1YWJXU0F0SGQ4V1dJaUF5MjlZZGk4cjFUd2JNMDkrVVUxSW1UYWt5ZnNSMWgydThhYkJoNkdKWDd4bFNCdz09LS14T3h1OGYrTU5oYjIwWHhMeU5pcnJ3PT0=--6733f26e741b825e17d3c4ef74720942756880da"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1792251908.108368,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "lastActiveOrg",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "6a8af1e0-9688-4dbe-839d-143fc721cb2d"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1779291906.812899,
+    "hostOnly": false,
+    "httpOnly": true,
+    "name": "routingHint",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "sk-ant-rh-eyJ0eXAiOiAiSldUIiwgImFsZyI6ICJFUzI1NiIsICJraWQiOiAiN0MxcWFPRnhqdWxaUjRFQnNuNk1UeUZGNWdDV2JHbFpNVDR2RklrRFFpbyJ9.eyJzdWIiOiAiMzVmZDJjNjYtZTZmZS00NGU5LTgwMzItYjM0ZTE4ZTIzNzE2IiwgImlhdCI6IDE3NzY2OTk5MDgsICJpc3MiOiAiY2xhdWRlLWFpLXJvdXRpbmciLCAib25ib2FyZGluZ19jb21wbGV0ZSI6IHRydWUsICJwaG9uZV92ZXJpZmllZCI6IGZhbHNlLCAiYWdlX3ZlcmlmaWVkIjogdHJ1ZSwgIm5hbWUiOiAiQWNoaWtldCJ9.8woa3WiUo-AX4bLrGFqnb_ulKbRvkEm7VyBKITh4aI78FtonB1VhVBoeTjcbx_Ma0Hx_IFqveDrWV6l36MfSHg"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1779119108.477852,
+    "hostOnly": false,
+    "httpOnly": true,
+    "name": "sessionKey",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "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"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1779119108.478117,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "sessionKeyLC",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "1776699908355"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1792239455.239474,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "user-sidebar-pinned",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "false"
+  },
+  {
+    "domain": ".claude.ai",
+    "expirationDate": 1792251908.412517,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "user-sidebar-visible-on-load",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "true"
+  }
+]
+END_FILE:cookies.json
+# path: src/chatem/compressor.py | lang: python | tokens: 1198 | size: 4792
+# imports: os, dataclasses, dataclass, typing, Optional, .fetcher, RawChat, what, anthropic, openai, OpenAI, google.generativeai
+# functions: build_prompt, compress_with_claude, compress_with_openai, compress_with_gemini, compress
+BEGIN_FILE:src/chatem/compressor.py
+import os
+from dataclasses import dataclass
+from typing import Optional
+
+from .fetcher import RawChat
+
+DETAIL_CONFIGS = {
+    "low": {
+        "description": "One short paragraph per phase. Only the single most important decision or artifact per phase, if any. Skip all back-and-forth clarification.",
+        "max_verbatim_blocks": 2,
+    },
+    "medium": {
+        "description": "A few sentences per phase capturing what was explored and decided. Retain code blocks, commands, and key conclusions verbatim. Skip pleasantries and filler.",
+        "max_verbatim_blocks": 8,
+    },
+    "high": {
+        "description": "Full phase breakdown with reasoning. Retain all code, commands, config, and important decisions verbatim. Capture why decisions were made, not just what.",
+        "max_verbatim_blocks": 999,
+    },
+}
+
+
+def build_prompt(chat: RawChat, detail: str) -> str:
+    cfg = DETAIL_CONFIGS[detail]
+
+    turns_text_parts = []
+    for i, msg in enumerate(chat.messages):
+        label = "USER" if msg.role == "user" else "ASSISTANT"
+        turns_text_parts.append(f"[{i + 1}] {label}:\n{msg.content}")
+    turns_text = "\n\n".join(turns_text_parts)
+
+    return f"""You are a technical knowledge distiller. You receive a raw AI conversation transcript and produce a dense, structured markdown document that captures the conversation's intellectual value with minimal tokens.
+
+DETAIL LEVEL: {detail}
+COMPRESSION RULE: {cfg["description"]}
+MAX VERBATIM BLOCKS: {cfg["max_verbatim_blocks"]} (code blocks, commands, schemas, configs that should be kept exactly as-is)
+
+CONVERSATION SOURCE: {chat.source_provider}
+CONVERSATION TITLE: {chat.title or "untitled"}
+
+OUTPUT FORMAT RULES:
+- Start with a single H1 title derived from what the conversation actually accomplished
+- Write a 1-2 sentence abstract right after the title
+- Divide into H2 phases. Phases are natural topic/goal shifts in the conversation, not individual messages. Name phases by what was achieved, not just discussed.
+- Under each phase: prose summary + any verbatim blocks worth retaining
+- End with an H2 "Outcomes" section: bullet list of concrete things produced (files, decisions, designs, answers)
+- Do not include filler, pleasantries, repetition, or meta-commentary about the conversation itself
+- Do not include timestamps or message numbers
+- Code blocks must use correct language fences
+- If the user made a key decision or constraint, capture it as a blockquote under the relevant phase
+
+TRANSCRIPT:
+{turns_text}
+
+Produce only the markdown document. No preamble, no explanation."""
+
+
+@dataclass
+class CompressedChat:
+    markdown: str
+    title: str
+    provider_used: str
+    model_used: str
+
+
+def compress_with_claude(prompt: str, model: Optional[str]) -> tuple[str, str]:
+    import anthropic
+
+    client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
+    model = model or "claude-opus-4-5"
+
+    msg = client.messages.create(
+        model=model,
+        max_tokens=4096,
+        messages=[{"role": "user", "content": prompt}],
+    )
+    return msg.content[0].text, model
+
+
+def compress_with_openai(prompt: str, model: Optional[str]) -> tuple[str, str]:
+    from openai import OpenAI
+
+    client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
+    model = model or "gpt-4o"
+
+    resp = client.chat.completions.create(
+        model=model,
+        messages=[{"role": "user", "content": prompt}],
+        max_tokens=4096,
+    )
+    return resp.choices[0].message.content, model
+
+
+def compress_with_gemini(prompt: str, model: Optional[str]) -> tuple[str, str]:
+    import google.generativeai as genai
+
+    genai.configure(api_key=os.environ["GEMINI_API_KEY"])
+
+    model_name = model or "models/gemini-2.5-flash-lite"
+    gen_model = genai.GenerativeModel(model_name)
+
+    resp = gen_model.generate_content(prompt)
+    return resp.text, model_name
+
+
+def compress(
+    chat: RawChat,
+    provider: str = "claude",
+    model: Optional[str] = None,
+    detail: str = "medium",
+) -> CompressedChat:
+    if not chat.messages:
+        raise ValueError("chat has no messages to compress")
+
+    prompt = build_prompt(chat, detail)
+
+    if provider == "claude":
+        markdown, model_used = compress_with_claude(prompt, model)
+    elif provider == "openai":
+        markdown, model_used = compress_with_openai(prompt, model)
+    elif provider == "gemini":
+        markdown, model_used = compress_with_gemini(prompt, model)
+    else:
+        raise ValueError(f"unknown provider: {provider}")
+
+    title = chat.title or "chat"
+    for line in markdown.splitlines():
+        if line.startswith("# "):
+            title = line[2:].strip()
+            break
+
+    return CompressedChat(
+        markdown=markdown,
+        title=title,
+        provider_used=provider,
+        model_used=model_used,
+    )
+END_FILE:src/chatem/compressor.py
+# path: fetch.js | lang: javascript | tokens: 716 | size: 2865
+# functions: getArg
+BEGIN_FILE:fetch.js
+const puppeteer = require("puppeteer");
+const fs = require("fs");
+const path = require("path");
+
+(async () => {
+  const args = process.argv.slice(2);
+
+  const getArg = (name, fallback = null) => {
+    const idx = args.indexOf(name);
+    if (idx === -1 || idx + 1 >= args.length) return fallback;
+    return args[idx + 1];
+  };
+
+  const url = getArg("--url", args[0]);
+  if (!url) {
+    console.error("missing URL. pass it as first arg or with --url");
+    process.exit(1);
+  }
+
+  const cookiesPath = getArg("--cookies", "./cookies.json");
+  const outPath = getArg("--out", "./temp.html");
+  const jsonOutPath = getArg("--json-out", "");
+  const timeout = Number(getArg("--timeout", "90000"));
+  const waitMs = Number(getArg("--wait-ms", "8000"));
+  const headlessArg = getArg("--headless", "true");
+  const headless = headlessArg !== "false";
+
+  const cookieFile = path.resolve(cookiesPath);
+  const cookies = fs.existsSync(cookieFile)
+    ? JSON.parse(fs.readFileSync(cookieFile, "utf-8"))
+    : [];
+
+  const browser = await puppeteer.launch({
+    headless,
+    args: [
+      "--no-sandbox",
+      "--disable-setuid-sandbox",
+      "--disable-blink-features=AutomationControlled",
+    ],
+  });
+
+  try {
+    const page = await browser.newPage();
+    const jsonCandidates = [];
+    const desktopUA =
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36";
+    await page.setUserAgent(desktopUA);
+    await page.setViewport({ width: 1366, height: 900 });
+    await page.evaluateOnNewDocument(() => {
+      Object.defineProperty(navigator, "webdriver", { get: () => undefined });
+    });
+
+    page.on("response", async (resp) => {
+      try {
+        const contentType = (resp.headers()["content-type"] || "").toLowerCase();
+        if (!contentType.includes("json")) return;
+        const text = await resp.text();
+        if (
+          text.includes("chat_messages") ||
+          text.includes("linear_conversation") ||
+          text.includes("\"sender\"") ||
+          text.includes("\"assistant\"")
+        ) {
+          jsonCandidates.push(text);
+        }
+      } catch (_) {}
+    });
+
+    if (cookies.length) {
+      await page.setCookie(...cookies);
+    }
+
+    await page.goto(url, {
+      waitUntil: "networkidle2",
+      timeout,
+    });
+    await page
+      .waitForSelector(
+        "[data-testid='user-message'], [data-testid='human-turn'], article[data-testid], .human-turn, .ai-turn",
+        { timeout: Math.min(timeout, 20000) }
+      )
+      .catch(() => {});
+    await new Promise((r) => setTimeout(r, waitMs));
+
+    fs.writeFileSync(path.resolve(outPath), await page.content());
+    if (jsonOutPath && jsonCandidates.length) {
+      fs.writeFileSync(path.resolve(jsonOutPath), jsonCandidates[0]);
+    }
+    console.log(`saved ${outPath}`);
+  } finally {
+    await browser.close();
+  }
+})();
+END_FILE:fetch.js
+# path: src/chatem/artifacts.py | lang: python | tokens: 558 | size: 2235
+# imports: json, os, subprocess, dataclasses, dataclass, exc, exc
+# functions: _project_root, _artifact_dir_for_markdown, fetch_artifacts_for_chat
+BEGIN_FILE:src/chatem/artifacts.py
+import json
+import os
+import subprocess
+from dataclasses import dataclass
+
+
+@dataclass
+class ArtifactFetchResult:
+    out_dir: str
+    manifest_path: str
+    count: int
+
+
+def _project_root() -> str:
+    return os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+
+
+def _artifact_dir_for_markdown(markdown_path: str) -> str:
+    md_abs = os.path.abspath(markdown_path)
+    base = os.path.splitext(os.path.basename(md_abs))[0]
+    return os.path.join(os.path.dirname(md_abs), f"{base}_artifacts")
+
+
+def fetch_artifacts_for_chat(
+    url: str,
+    cookies_path: str,
+    markdown_path: str,
+    timeout_ms: int = 90000,
+    wait_ms: int = 8000,
+) -> ArtifactFetchResult:
+    script_path = os.path.join(_project_root(), "artifact_fetcher.js")
+    if not os.path.exists(script_path):
+        raise RuntimeError("artifact_fetcher.js not found in project root")
+
+    out_dir = _artifact_dir_for_markdown(markdown_path)
+    os.makedirs(out_dir, exist_ok=True)
+    manifest_path = os.path.join(out_dir, "artifact_manifest.json")
+
+    cmd = [
+        "node",
+        script_path,
+        "--url",
+        url,
+        "--cookies",
+        cookies_path,
+        "--out",
+        out_dir,
+        "--meta-out",
+        manifest_path,
+        "--timeout",
+        str(timeout_ms),
+        "--wait-ms",
+        str(wait_ms),
+        "--headless",
+        "true",
+    ]
+
+    try:
+        subprocess.run(cmd, check=True, capture_output=True, text=True)
+    except FileNotFoundError as exc:
+        raise RuntimeError("node is required for artifact fetching but was not found") from exc
+    except subprocess.CalledProcessError as exc:
+        details = exc.stderr.strip() or exc.stdout.strip() or "unknown error"
+        raise RuntimeError(f"artifact fetching failed: {details}") from exc
+
+    count = 0
+    if os.path.exists(manifest_path):
+        try:
+            with open(manifest_path, "r", encoding="utf-8") as f:
+                manifest = json.load(f)
+            if isinstance(manifest, list):
+                count = len(manifest)
+        except (json.JSONDecodeError, OSError):
+            count = 0
+
+    return ArtifactFetchResult(
+        out_dir=out_dir,
+        manifest_path=manifest_path,
+        count=count,
+    )
+
+END_FILE:src/chatem/artifacts.py
+# path: src/chatem/writer.py | lang: python | tokens: 449 | size: 1799
+# imports: os, re, datetime, datetime,, .compressor, CompressedChat, .fetcher, RawChat
+# functions: slugify, build_metadata_header, write_output
+BEGIN_FILE:src/chatem/writer.py
+import os
+import re
+from datetime import datetime, timezone
+
+from .compressor import CompressedChat
+from .fetcher import RawChat
+
+
+def slugify(text: str) -> str:
+    text = text.lower()
+    text = re.sub(r"[^\w\s-]", "", text)
+    text = re.sub(r"[\s_-]+", "-", text)
+    text = text.strip("-")
+    return text[:80] or "chat"
+
+
+def build_metadata_header(
+    chat: RawChat, compressed: CompressedChat, detail: str
+) -> str:
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    lines = [
+        "---",
+        f"source: {chat.source_url}",
+        f"fetched_from: {chat.source_provider}",
+        f"compressed_by: {compressed.provider_used} / {compressed.model_used}",
+        f"detail: {detail}",
+        f"messages_in_source: {len(chat.messages)}",
+        f"date: {now}",
+        "---",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def write_output(
+    chat: RawChat,
+    compressed: CompressedChat,
+    detail: str,
+    out_dir: str = "~/Documents/chat-memory",
+) -> str:
+    out_root = os.path.expanduser(out_dir)
+    chat_folder = slugify(compressed.title or chat.title or "chat")
+    target_dir = os.path.join(out_root, chat_folder)
+    os.makedirs(target_dir, exist_ok=True)
+
+    filename = slugify(compressed.title) + ".md"
+    filepath = os.path.join(target_dir, filename)
+
+    if os.path.exists(filepath):
+        base = slugify(compressed.title)
+        count = 1
+        while os.path.exists(os.path.join(target_dir, f"{base}-{count}.md")):
+            count += 1
+        filename = f"{base}-{count}.md"
+        filepath = os.path.join(target_dir, filename)
+
+    header = build_metadata_header(chat, compressed, detail)
+    full_content = header + compressed.markdown
+
+    with open(filepath, "w", encoding="utf-8") as f:
+        f.write(full_content)
+
+    return filepath
+END_FILE:src/chatem/writer.py
+# path: chatem.sh | lang: shell | tokens: 150 | size: 600
+BEGIN_FILE:chatem.sh
+
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+
+URL="${1:-}"
+if [[ -z "$URL" ]]; then
+  if [[ -f ".env" ]]; then
+    URL="$(sed -n 's/^TEST_URL=//p' .env | head -n1)"
+  fi
+fi
+
+if [[ -z "$URL" ]]; then
+  echo "Usage: ./chatem.sh <chat_url>"
+  echo "Or set TEST_URL in .env and run: ./chatem.sh"
+  exit 1
+fi
+
+if [[ ! -f "cookies.json" ]]; then
+  echo "Missing cookies.json in: $SCRIPT_DIR"
+  exit 1
+fi
+
+echo "Fetching and summarizing chat..."
+uv run python main.py "$URL" --browser-fetch --cookies "cookies.json" --provider "gemini"
+END_FILE:chatem.sh
+# path: pyproject.toml | lang: toml | tokens: 133 | size: 534
+BEGIN_FILE:pyproject.toml
+[project]
+name = "chatem"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx[http2]>=0.27.0",
+    "playwright>=1.40.0",
+    "anthropic>=0.34.0",
+    "google-generativeai>=0.7.0",
+    "openai>=1.40.0",
+    "python-dotenv>=1.0.0",
+    "beautifulsoup4>=4.12.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+chat2md = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/chatem"]
+
+[tool.pyright]
+pythonVersion = "3.12"
+include = ["."]
+END_FILE:pyproject.toml
+# path: src/chatem/__init__.py | lang: python | tokens: 17 | size: 71
+# imports: .compressor, *, .fetcher, *, .writer, *
+BEGIN_FILE:src/chatem/__init__.py
+from .compressor import *
+from .fetcher import *
+from .writer import *
+END_FILE:src/chatem/__init__.py
+# path: package.json | lang: json | tokens: 14 | size: 56
+BEGIN_FILE:package.json
+{
+  "dependencies": {
+    "puppeteer": "^24.42.0"
+  }
+}
+END_FILE:package.json
+# included: 13 / 13 | total tokens: 25428
